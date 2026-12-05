@@ -1,76 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="330" viewBox="0 0 940 330" role="img" aria-labelledby="title desc">
-  <title id="title">Noodle, the pocket pet living in this README</title>
-  <desc id="desc">An animated peach-colored cat blinks and swishes its tail beside instructions to choose a care scene below.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="360" viewBox="0 0 940 360" role="img" aria-labelledby="title desc">
+  <title id="title">Noodle's world tour</title>
+  <desc id="desc">A fictional traveling cat loops across a stylized world map from Southeast Asia through Japan, Europe, Africa, South America, North America, and Oceania, then returns home.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#211d38" />
       <stop offset=".58" stop-color="#2e254a" />
       <stop offset="1" stop-color="#163b42" />
     </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a4f3cf" stop-opacity=".36" />
+      <stop offset="1" stop-color="#79c0ff" stop-opacity=".22" />
+    </linearGradient>
     <linearGradient id="fur" x1="0" y1="0" x2=".8" y2="1">
       <stop offset="0" stop-color="#ffc49a" />
       <stop offset="1" stop-color="#e98d68" />
     </linearGradient>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="5" result="blur" />
-      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".1" />
     </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
   </defs>
   <style>
-    .float { animation: float 3s ease-in-out infinite; transform-origin: 265px 190px; }
-    .tail { animation: swish 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: 12% 85%; }
+    .traveler { animation: journey 22s ease-in-out infinite; transform-box: view-box; transform-origin: 0 0; }
     .eyes { animation: blink 4.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .spark { animation: twinkle 2.3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .spark:nth-of-type(2) { animation-delay: .6s; }
-    .spark:nth-of-type(3) { animation-delay: 1.2s; }
-    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-    @keyframes swish { 0%, 100% { rotate: -9deg; } 50% { rotate: 13deg; } }
+    .tail { animation: swish 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: 12% 85%; }
+    .marker { animation: beacon 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .marker:nth-of-type(2n) { animation-delay: .6s; }
+    @keyframes journey {
+      0%, 100% { transform: translate(744px, 185px); }
+      12% { transform: translate(780px, 137px); }
+      25% { transform: translate(548px, 83px); }
+      37% { transform: translate(484px, 161px); }
+      50% { transform: translate(536px, 135px); }
+      62% { transform: translate(305px, 202px); }
+      75% { transform: translate(250px, 116px); }
+      87% { transform: translate(788px, 230px); }
+    }
     @keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.12); } }
-    @keyframes twinkle { 0%, 100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.15); } }
-    @media (prefers-reduced-motion: reduce) { .float, .tail, .eyes, .spark { animation: none; } }
+    @keyframes swish { 0%, 100% { rotate: -9deg; } 50% { rotate: 13deg; } }
+    @keyframes beacon { 0%, 100% { opacity: .7; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.14); } }
+    @media (prefers-reduced-motion: reduce) {
+      .traveler, .eyes, .tail, .marker { animation: none; }
+      .traveler { transform: translate(744px, 185px); }
+    }
   </style>
-  <rect x="5" y="5" width="930" height="320" rx="28" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".16" stroke-width="2" />
-  <rect x="6" y="6" width="928" height="318" rx="27" fill="url(#dots)" />
-  <circle cx="164" cy="62" r="2" fill="#ffe49a" />
-  <circle cx="346" cy="72" r="2.5" fill="#a4f3cf" />
-  <circle cx="394" cy="232" r="2" fill="#c5a8ff" />
-  <path class="spark" d="M132 147 l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#ffe49a" />
-  <path class="spark" d="M375 119 l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#a4f3cf" />
-  <path class="spark" d="M355 263 l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffc49a" />
-  <ellipse cx="264" cy="278" rx="122" ry="15" fill="#100d20" opacity=".34" />
-  <g class="float">
-    <path class="tail" d="M218 226 C164 259 162 202 197 188" fill="none" stroke="#e98d68" stroke-width="19" stroke-linecap="round" />
-    <ellipse cx="267" cy="224" rx="72" ry="54" fill="url(#fur)" />
-    <path d="M219 119 L210 59 L253 88 Q270 82 286 89 L330 57 L322 126" fill="#f2a17a" stroke="#f2a17a" stroke-width="5" stroke-linejoin="round" />
-    <path d="M222 105 L218 72 L245 93 M295 93 L323 71 L319 107" fill="#ffb6a4" />
-    <circle cx="267" cy="147" r="63" fill="url(#fur)" />
-    <ellipse cx="226" cy="169" rx="11" ry="7" fill="#ff9f9b" opacity=".62" />
-    <ellipse cx="308" cy="169" rx="11" ry="7" fill="#ff9f9b" opacity=".62" />
-    <g class="eyes" fill="#352944">
-      <ellipse cx="245" cy="145" rx="5" ry="7" />
-      <ellipse cx="289" cy="145" rx="5" ry="7" />
-    </g>
-    <path d="M261 160 Q267 166 273 160 Q267 171 261 160" fill="#9a5360" />
-    <path d="M267 171 Q259 180 250 174 M267 171 Q275 180 284 174" fill="none" stroke="#9a5360" stroke-width="2.5" stroke-linecap="round" />
-    <path d="M230 166 L204 161 M231 174 L205 178 M304 166 L330 161 M303 174 L329 178" fill="none" stroke="#9a5360" stroke-width="2" stroke-linecap="round" />
-    <path d="M234 207 Q267 193 300 207" fill="none" stroke="#a4f3cf" stroke-width="8" stroke-linecap="round" />
-    <circle cx="267" cy="205" r="7" fill="#ffe49a" />
-    <path d="M260 205 l7-7 7 7-7 7z" fill="#fff2bd" />
-    <ellipse cx="239" cy="268" rx="20" ry="8" fill="#ffc49a" />
-    <ellipse cx="295" cy="268" rx="20" ry="8" fill="#ffc49a" />
+  <rect x="5" y="5" width="930" height="350" rx="28" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".16" stroke-width="2" />
+  <rect x="6" y="6" width="928" height="348" rx="27" fill="url(#dots)" />
+  <text x="38" y="53" fill="#fff7ed" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="29" font-weight="800" letter-spacing="-.7">Noodle's world tour</text>
+  <text x="40" y="79" fill="#d5cbe6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">A fictional circumnavigation · seven postcard stops · all in this README</text>
+  <g fill="url(#land)" stroke="#a4f3cf" stroke-opacity=".22" stroke-width="1.5">
+    <path d="M174 139 C189 119 213 112 237 116 L257 106 278 114 299 110 320 125 340 130 350 145 336 156 323 158 313 171 295 173 284 191 270 186 261 172 245 170 235 157 215 160 204 151 188 153z" />
+    <path d="M289 190 C304 187 319 193 329 205 L333 222 344 235 337 252 330 270 318 288 307 275 304 256 293 241 289 223 280 211z" />
+    <path d="M474 127 C484 115 501 111 515 115 L524 124 518 134 504 138 496 148 481 144z" />
+    <path d="M493 151 C507 143 524 148 536 157 L544 175 538 191 531 209 520 227 510 218 505 200 497 187 490 170z" />
+    <path d="M526 121 L543 111 565 114 579 107 604 111 623 108 645 117 666 111 688 118 708 116 729 126 748 123 766 137 785 139 797 151 782 163 766 159 755 170 740 166 731 179 712 174 701 187 682 180 667 188 650 178 637 181 622 167 602 170 592 158 574 161 562 149 543 151 535 138z" />
+    <path d="M606 174 C619 171 632 177 640 188 L644 204 636 218 629 237 617 244 609 228 600 216 598 198 590 187z" />
+    <path d="M777 229 C793 220 812 224 824 234 L834 247 826 260 808 264 793 256 780 246z" />
+    <path d="M846 204 L854 200 860 205 856 214 849 213z" />
+    <path d="M766 187 L774 182 780 188 777 196 770 198z" />
   </g>
-  <g transform="translate(356 248)">
-    <circle cx="0" cy="0" r="22" fill="#ff9f9b" />
-    <path d="M-22 0h44M0-22v44M-16-16l32 32M16-16l-32 32" stroke="#ffd5c8" stroke-width="3" opacity=".8" />
-    <circle cx="-7" cy="-7" r="3" fill="#ffffff" opacity=".75" />
+  <path d="M766 192 C789 169 795 151 790 145 C758 112 624 89 566 98 C522 105 503 139 500 169 C512 164 531 153 551 146 C490 164 405 206 322 224 C295 219 274 176 272 143 C360 107 624 89 802 247 C789 230 773 210 766 192" fill="none" stroke="#a4f3cf" stroke-opacity=".65" stroke-width="2.5" stroke-dasharray="5 8" stroke-linecap="round" />
+  <g fill="#ffe49a" stroke="#211d38" stroke-width="3" filter="url(#glow)">
+    <circle class="marker" cx="766" cy="192" r="5" />
+    <circle class="marker" cx="790" cy="145" r="5" />
+    <circle class="marker" cx="566" cy="98" r="5" />
+    <circle class="marker" cx="500" cy="169" r="5" />
+    <circle class="marker" cx="551" cy="146" r="5" />
+    <circle class="marker" cx="322" cy="224" r="5" />
+    <circle class="marker" cx="272" cy="143" r="5" />
+    <circle class="marker" cx="802" cy="247" r="5" />
   </g>
-  <path d="M456 47v236" stroke="#ffffff" stroke-opacity=".14" stroke-width="2" />
-  <text x="505" y="91" fill="#a4f3cf" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3">PROFILE PET · NO. 001</text>
-  <text x="500" y="161" fill="#fff7ed" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="56" font-weight="800" letter-spacing="-2">Noodle</text>
-  <text x="505" y="196" fill="#d5cbe6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">The little cat living in this README.</text>
-  <rect x="505" y="226" width="326" height="47" rx="14" fill="#a4f3cf" fill-opacity=".12" stroke="#a4f3cf" stroke-opacity=".38" />
-  <text x="526" y="255" fill="#caffdf" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700">↓ CHOOSE A CARE SCENE BELOW</text>
+  <g class="traveler" filter="url(#glow)">
+    <path class="tail" d="M18 38 C2 49 2 31 13 27" fill="none" stroke="#e98d68" stroke-width="6" stroke-linecap="round" />
+    <ellipse cx="28" cy="43" rx="18" ry="10" fill="url(#fur)" />
+    <path d="M12 21 L14 5 L25 14 Q31 11 37 14 L49 5 L48 24" fill="#f2a17a" stroke="#f2a17a" stroke-width="2" stroke-linejoin="round" />
+    <path d="M17 18 L16 10 L23 16 M39 16 L46 10 L45 20" fill="#ffb6a4" />
+    <circle cx="31" cy="26" r="19" fill="url(#fur)" />
+    <g class="eyes" fill="#352944"><ellipse cx="25" cy="25" rx="1.8" ry="3" /><ellipse cx="37" cy="25" rx="1.8" ry="3" /></g>
+    <path d="M29 31 Q31 34 33 31 Q31 36 29 31" fill="#9a5360" />
+    <path d="M31 36 Q27 40 23 37 M31 36 Q35 40 39 37" fill="none" stroke="#9a5360" stroke-width="1.2" stroke-linecap="round" />
+    <path d="M15 31 L7 30 M15 35 L7 37 M47 31 L55 30 M47 35 L55 37" fill="none" stroke="#9a5360" stroke-width="1.2" stroke-linecap="round" />
+    <path d="M19 43 Q31 39 43 43 L40 49 Q31 52 22 49z" fill="#a4f3cf" />
+    <path d="M29 43 l3-3 3 3-3 3z" fill="#ffe49a" />
+  </g>
+  <path d="M38 309h864" stroke="#ffffff" stroke-opacity=".14" />
+  <text x="40" y="333" fill="#caffdf" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">FOLLOW THE DASHED ROUTE · TAP A POSTCARD BELOW</text>
+  <text x="900" y="333" fill="#d5cbe6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" text-anchor="end">NOODLE · 01</text>
 </svg>
