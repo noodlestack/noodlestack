@@ -6,7 +6,7 @@
 
 **Tools that remove friction. Software built with care.**
 
-<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/profile-motion.svg" width="100%" alt="Hand-illustrated animated work desk: a laptop cursor blinks, a notebook line is drawn, coffee steam curls upward, and a desk plant sways" />
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/workbench-motion.svg" width="100%" alt="Hand-illustrated animated work desk: a laptop cursor blinks, a notebook line is drawn, coffee steam curls upward, and a desk plant sways" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-noodlestack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/noodlestack)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
