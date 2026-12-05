@@ -26,20 +26,12 @@
     <path d="M45 246h36m8 0h12m86 0h35" stroke="#F6C95F" stroke-width="3" stroke-linecap="square"/>
     <circle cx="225" cy="71" r="4" fill="#F2694E"/>
     <circle cx="237" cy="71" r="4" fill="#F6C95F"/>
-    <text x="282" y="91" fill="#384DC5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">INDEPENDENT SOFTWARE BUILDER</text>
-    <text x="278" y="137" fill="#26233D" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="-.5">MICHAEL JAMES G. RIAMBON</text>
-    <path d="M282 154h638" stroke="#26233D" stroke-width="2"/>
-    <text x="282" y="185" fill="#26233D" font-family="Arial, Helvetica, sans-serif" font-size="17">Practical tools, playful web experiences, and software for real workflows.</text>
-    <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1">
-      <path d="M282 213h175v31H282z" fill="#F2694E"/>
-      <text x="369.5" y="233" fill="#26233D" text-anchor="middle">DEVELOPER TOOLS</text>
-      <path d="M467 213h157v31H467z" fill="#F6C95F"/>
-      <text x="545.5" y="233" fill="#26233D" text-anchor="middle">PLAYFUL WEB</text>
-      <path d="M634 213h286v31H634z" fill="#D6DDF7"/>
-      <text x="777" y="233" fill="#26233D" text-anchor="middle">REAL-WORLD WORKFLOWS</text>
-    </g>
-    <path d="M282 266h638" stroke="#26233D" stroke-width="1" opacity=".35"/>
-    <text x="282" y="288" fill="#26233D" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">BUILD WITH CARE  /  KEEP LEARNING  /  SHARE THE WORK</text>
-    <path d="M908 278l8 8-8 8m-11-8h19" fill="none" stroke="#F2694E" stroke-width="3" stroke-linecap="square"/>
+    <text x="282" y="101" fill="#384DC5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">WHAT I BUILD</text>
+    <text x="278" y="146" fill="#26233D" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" letter-spacing="-.5">PRACTICAL TOOLS</text>
+    <text x="282" y="181" fill="#F2694E" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing=".3">PLAYFUL WEB</text>
+    <text x="282" y="214" fill="#26233D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing=".7">REAL-WORLD WORKFLOWS</text>
+    <path d="M282 237h638" stroke="#26233D" stroke-width="2"/>
+    <text x="282" y="269" fill="#384DC5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.3">RUST  /  TYPESCRIPT  /  PYTHON</text>
+    <path d="M908 258l8 8-8 8m-11-8h19" fill="none" stroke="#F2694E" stroke-width="3" stroke-linecap="square"/>
   </g>
 </svg>

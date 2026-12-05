@@ -16,7 +16,7 @@ I build practical tools, playful web experiences, and software for real-world wo
 <a href="https://github.com/noodlestack"><img src="https://img.shields.io/badge/GitHub-noodlestack-384DC5?style=flat-square&logo=github&logoColor=white" alt="GitHub: noodlestack" /></a>
 <a href="https://www.linkedin.com/in/michael-james-riambon-15b6a1307/"><img src="https://img.shields.io/badge/LinkedIn-connect-F2694E?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
-<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/profile-card-print.svg" width="100%" alt="Screen-printed builder card in cobalt, coral, and marigold, with an original pixel cat at a laptop." />
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/profile-card-screenprint-v2.svg" width="100%" alt="Screen-printed builder card in cobalt, coral, and marigold, with an original pixel cat at a laptop." />
 
 [Selected work](#selected-work) · [Contribution garden](#contribution-garden) · [GitHub](https://github.com/noodlestack)
 
@@ -30,17 +30,17 @@ I build practical tools, playful web experiences, and software for real-world wo
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/noodlestack/beehaven">
-        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-beehaven-print.svg" width="100%" alt="Beehaven — run coding agents in parallel, review changes, and merge from one desktop cockpit." />
+        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-beehaven-screenprint-v2.svg" width="100%" alt="Beehaven — run coding agents in parallel, review changes, and merge from one desktop cockpit." />
       </a>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/noodlestack/Hoho.xo">
-        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-hoho-print.svg" width="100%" alt="Hoho.xo — a 3D ASCII holiday world with shareable QR links and anonymous notes." />
+        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-hoho-screenprint-v2.svg" width="100%" alt="Hoho.xo — a 3D ASCII holiday world with shareable QR links and anonymous notes." />
       </a>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/noodlestack/KUVENTORY">
-        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-kuventory-print.svg" width="100%" alt="KUVENTORY — web-based inventory management for Kape Uno Bistro." />
+        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-kuventory-screenprint-v2.svg" width="100%" alt="KUVENTORY — web-based inventory management for Kape Uno Bistro." />
       </a>
     </td>
   </tr>
