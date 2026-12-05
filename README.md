@@ -45,6 +45,12 @@ I build practical software and developer tools, with occasional playful web expe
 
 ## GitHub activity
 
+<p align="center">
+  <a href="https://github.com/noodlestack">
+    <img src="https://streak-stats.demolab.com?user=noodlestack&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for noodlestack" />
+  </a>
+</p>
+
 My contribution graph, animated by GitHub Actions:
 
 <a href="https://github.com/noodlestack">
