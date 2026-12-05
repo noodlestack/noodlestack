@@ -1,92 +1,205 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="940" height="360" viewBox="0 0 940 360" role="img" aria-labelledby="title desc">
-  <title id="title">Noodle's world tour</title>
-  <desc id="desc">A fictional traveling cat loops across a stylized world map from Southeast Asia through Japan, Europe, Africa, South America, North America, and Oceania, then returns home.</desc>
+  <title id="title">Noodle's evening stroll through Bit-Cat City</title>
+  <desc id="desc">A colorful pixel-art city at dusk. Noodle, a little orange cat, walks along the street, greets Pip the sidewalk cat, spots Miso in a café window, and waves to a friendly baker.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#211d38" />
-      <stop offset=".58" stop-color="#2e254a" />
-      <stop offset="1" stop-color="#163b42" />
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24133f" />
+      <stop offset=".52" stop-color="#40336e" />
+      <stop offset="1" stop-color="#155c69" />
     </linearGradient>
-    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#a4f3cf" stop-opacity=".36" />
-      <stop offset="1" stop-color="#79c0ff" stop-opacity=".22" />
+    <linearGradient id="street" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#453362" />
+      <stop offset="1" stop-color="#24203e" />
     </linearGradient>
-    <linearGradient id="fur" x1="0" y1="0" x2=".8" y2="1">
-      <stop offset="0" stop-color="#ffc49a" />
-      <stop offset="1" stop-color="#e98d68" />
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd07b" />
+      <stop offset="1" stop-color="#f07f55" />
     </linearGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".1" />
+    <pattern id="stars" width="42" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="8" r="1.2" fill="#fff1b8" opacity=".7" />
+      <circle cx="29" cy="23" r="1" fill="#a4f3cf" opacity=".65" />
     </pattern>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="4" result="blur" />
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
       <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
   </defs>
   <style>
-    .traveler { animation: journey 22s ease-in-out infinite; transform-box: view-box; transform-origin: 0 0; }
-    .eyes { animation: blink 4.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .tail { animation: swish 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: 12% 85%; }
-    .marker { animation: beacon 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .marker:nth-of-type(2n) { animation-delay: .6s; }
-    @keyframes journey {
-      0%, 100% { transform: translate(744px, 185px); }
-      12% { transform: translate(780px, 137px); }
-      25% { transform: translate(548px, 83px); }
-      37% { transform: translate(484px, 161px); }
-      50% { transform: translate(536px, 135px); }
-      62% { transform: translate(305px, 202px); }
-      75% { transform: translate(250px, 116px); }
-      87% { transform: translate(788px, 230px); }
+    .walker { animation: stroll 18s cubic-bezier(.42, 0, .58, 1) infinite; transform-box: view-box; transform-origin: 0 0; }
+    .body-bob { animation: bob .38s steps(2, end) infinite; }
+    .legs-a, .legs-b { animation-duration: 18s; animation-timing-function: steps(1, end); animation-iteration-count: infinite; }
+    .legs-a { animation-name: gait-a; }
+    .legs-b { animation-name: gait-b; }
+    .tail { animation: tail-swish 1.5s ease-in-out infinite; transform-box: fill-box; transform-origin: 10% 85%; }
+    .friend-tail { animation: tail-swish 1.9s ease-in-out infinite; transform-box: fill-box; transform-origin: 0 100%; }
+    .friend-eyes, .window-eyes { animation: blink 4.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .wave-arm { animation: greet 18s ease-in-out infinite; transform-box: view-box; transform-origin: 690px 226px; }
+    .paw-hello { animation: meet 18s steps(1, end) infinite; }
+    .neighbor-hello { animation: neighbor 18s steps(1, end) infinite; }
+    .window-light { animation: window-glow 3.2s ease-in-out infinite alternate; }
+    @keyframes stroll {
+      0% { transform: translate(22px, 232px); }
+      33% { transform: translate(338px, 232px); }
+      42% { transform: translate(338px, 232px); }
+      66% { transform: translate(602px, 232px); }
+      76% { transform: translate(602px, 232px); }
+      97%, 100% { transform: translate(862px, 232px); }
     }
-    @keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.12); } }
-    @keyframes swish { 0%, 100% { rotate: -9deg; } 50% { rotate: 13deg; } }
-    @keyframes beacon { 0%, 100% { opacity: .7; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.14); } }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    @keyframes gait-a {
+      0%, 3%, 6%, 9%, 12%, 15%, 18%, 21%, 24%, 27%, 30%, 33%, 34%, 42% { opacity: 1; }
+      43%, 46%, 49%, 52%, 55%, 58%, 61%, 64%, 66%, 67%, 76% { opacity: 0; }
+      77%, 80%, 83%, 86%, 89%, 92%, 95%, 98%, 100% { opacity: 1; }
+    }
+    @keyframes gait-b {
+      0%, 3%, 6%, 9%, 12%, 15%, 18%, 21%, 24%, 27%, 30%, 33%, 34%, 42% { opacity: 0; }
+      43%, 46%, 49%, 52%, 55%, 58%, 61%, 64%, 66%, 67%, 76% { opacity: 1; }
+      77%, 80%, 83%, 86%, 89%, 92%, 95%, 98%, 100% { opacity: 0; }
+    }
+    @keyframes tail-swish { 0%, 100% { rotate: -8deg; } 50% { rotate: 12deg; } }
+    @keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.1); } }
+    @keyframes greet {
+      0%, 68% { transform: rotate(0deg); }
+      71%, 74%, 77% { transform: rotate(-24deg); }
+      72.5%, 75.5% { transform: rotate(8deg); }
+      80%, 100% { transform: rotate(0deg); }
+    }
+    @keyframes meet {
+      0%, 34% { opacity: 0; transform: translateY(4px) scale(.7); }
+      37%, 41% { opacity: 1; transform: translateY(0) scale(1); }
+      44%, 100% { opacity: 0; transform: translateY(-3px) scale(.8); }
+    }
+    @keyframes neighbor {
+      0%, 69% { opacity: 0; transform: translateY(4px); }
+      72%, 77% { opacity: 1; transform: translateY(0); }
+      81%, 100% { opacity: 0; transform: translateY(-3px); }
+    }
+    @keyframes window-glow { from { opacity: .7; } to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
-      .traveler, .eyes, .tail, .marker { animation: none; }
-      .traveler { transform: translate(744px, 185px); }
+      .walker, .body-bob, .legs-a, .legs-b, .tail, .friend-tail, .friend-eyes, .window-eyes, .wave-arm, .paw-hello, .neighbor-hello, .window-light { animation: none; }
+      .walker { transform: translate(338px, 232px); }
+      .legs-a { opacity: 1; }
+      .legs-b { opacity: 0; }
+      .paw-hello, .neighbor-hello { opacity: 1; }
     }
   </style>
-  <rect x="5" y="5" width="930" height="350" rx="28" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".16" stroke-width="2" />
-  <rect x="6" y="6" width="928" height="348" rx="27" fill="url(#dots)" />
-  <text x="38" y="53" fill="#fff7ed" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="29" font-weight="800" letter-spacing="-.7">Noodle's world tour</text>
-  <text x="40" y="79" fill="#d5cbe6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">A fictional circumnavigation · seven postcard stops · all in this README</text>
-  <g fill="url(#land)" stroke="#a4f3cf" stroke-opacity=".22" stroke-width="1.5">
-    <path d="M174 139 C189 119 213 112 237 116 L257 106 278 114 299 110 320 125 340 130 350 145 336 156 323 158 313 171 295 173 284 191 270 186 261 172 245 170 235 157 215 160 204 151 188 153z" />
-    <path d="M289 190 C304 187 319 193 329 205 L333 222 344 235 337 252 330 270 318 288 307 275 304 256 293 241 289 223 280 211z" />
-    <path d="M474 127 C484 115 501 111 515 115 L524 124 518 134 504 138 496 148 481 144z" />
-    <path d="M493 151 C507 143 524 148 536 157 L544 175 538 191 531 209 520 227 510 218 505 200 497 187 490 170z" />
-    <path d="M526 121 L543 111 565 114 579 107 604 111 623 108 645 117 666 111 688 118 708 116 729 126 748 123 766 137 785 139 797 151 782 163 766 159 755 170 740 166 731 179 712 174 701 187 682 180 667 188 650 178 637 181 622 167 602 170 592 158 574 161 562 149 543 151 535 138z" />
-    <path d="M606 174 C619 171 632 177 640 188 L644 204 636 218 629 237 617 244 609 228 600 216 598 198 590 187z" />
-    <path d="M777 229 C793 220 812 224 824 234 L834 247 826 260 808 264 793 256 780 246z" />
-    <path d="M846 204 L854 200 860 205 856 214 849 213z" />
-    <path d="M766 187 L774 182 780 188 777 196 770 198z" />
+
+  <rect x="5" y="5" width="930" height="350" rx="27" fill="url(#sky)" stroke="#ffffff" stroke-opacity=".18" stroke-width="2" />
+  <rect x="7" y="7" width="926" height="345" rx="25" fill="url(#stars)" opacity=".55" />
+  <circle cx="846" cy="58" r="23" fill="#ffda87" opacity=".92" />
+  <circle cx="854" cy="51" r="23" fill="#40336e" />
+  <text x="38" y="48" fill="#fff6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="25" font-weight="800" letter-spacing="-.6">Noodle's little city</text>
+  <text x="40" y="70" fill="#cfc5ef" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">pixel paws · friendly faces · one very good evening walk</text>
+
+  <g shape-rendering="crispEdges">
+    <path d="M18 254V157l46-39 49 24 18-15 57 29v98z" fill="#554077" />
+    <path d="M187 254V118l43-29 54 11 47 37v117z" fill="#49366b" />
+    <path d="M563 254V130l42-31 50 15 34-27 53 24v143z" fill="#594272" />
+    <path d="M696 254V105l52-24 47 18 42-16 51 38v133z" fill="#3e4776" />
+    <path d="M831 254V145l43-30 47 29v110z" fill="#59416c" />
+    <path d="M18 254V157l46-39 49 24 18-15 57 29v98z" fill="none" stroke="#a88bd1" stroke-opacity=".4" stroke-width="2" />
+    <path d="M187 254V118l43-29 54 11 47 37v117z" fill="none" stroke="#b08bd4" stroke-opacity=".34" stroke-width="2" />
+    <path d="M563 254V130l42-31 50 15 34-27 53 24v143z" fill="none" stroke="#83d7ca" stroke-opacity=".35" stroke-width="2" />
+    <path d="M696 254V105l52-24 47 18 42-16 51 38v133z" fill="none" stroke="#90a9e8" stroke-opacity=".38" stroke-width="2" />
+    <path d="M831 254V145l43-30 47 29v110z" fill="none" stroke="#d59aca" stroke-opacity=".4" stroke-width="2" />
   </g>
-  <path d="M766 192 C789 169 795 151 790 145 C758 112 624 89 566 98 C522 105 503 139 500 169 C512 164 531 153 551 146 C490 164 405 206 322 224 C295 219 274 176 272 143 C360 107 624 89 802 247 C789 230 773 210 766 192" fill="none" stroke="#a4f3cf" stroke-opacity=".65" stroke-width="2.5" stroke-dasharray="5 8" stroke-linecap="round" />
-  <g fill="#ffe49a" stroke="#211d38" stroke-width="3" filter="url(#glow)">
-    <circle class="marker" cx="766" cy="192" r="5" />
-    <circle class="marker" cx="790" cy="145" r="5" />
-    <circle class="marker" cx="566" cy="98" r="5" />
-    <circle class="marker" cx="500" cy="169" r="5" />
-    <circle class="marker" cx="551" cy="146" r="5" />
-    <circle class="marker" cx="322" cy="224" r="5" />
-    <circle class="marker" cx="272" cy="143" r="5" />
-    <circle class="marker" cx="802" cy="247" r="5" />
+
+  <g class="window-light" fill="#ffd77b">
+    <rect x="39" y="163" width="15" height="20" /><rect x="76" y="163" width="15" height="20" />
+    <rect x="139" y="172" width="14" height="19" /><rect x="164" y="172" width="14" height="19" />
+    <rect x="211" y="135" width="17" height="20" /><rect x="250" y="135" width="17" height="20" /><rect x="290" y="157" width="17" height="20" />
+    <rect x="584" y="151" width="16" height="19" /><rect x="621" y="151" width="16" height="19" /><rect x="663" y="145" width="16" height="19" />
+    <rect x="715" y="121" width="17" height="19" /><rect x="754" y="121" width="17" height="19" /><rect x="798" y="143" width="17" height="19" />
+    <rect x="850" y="160" width="16" height="19" /><rect x="890" y="160" width="16" height="19" />
   </g>
-  <g class="traveler" filter="url(#glow)">
-    <path class="tail" d="M18 38 C2 49 2 31 13 27" fill="none" stroke="#e98d68" stroke-width="6" stroke-linecap="round" />
-    <ellipse cx="28" cy="43" rx="18" ry="10" fill="url(#fur)" />
-    <path d="M12 21 L14 5 L25 14 Q31 11 37 14 L49 5 L48 24" fill="#f2a17a" stroke="#f2a17a" stroke-width="2" stroke-linejoin="round" />
-    <path d="M17 18 L16 10 L23 16 M39 16 L46 10 L45 20" fill="#ffb6a4" />
-    <circle cx="31" cy="26" r="19" fill="url(#fur)" />
-    <g class="eyes" fill="#352944"><ellipse cx="25" cy="25" rx="1.8" ry="3" /><ellipse cx="37" cy="25" rx="1.8" ry="3" /></g>
-    <path d="M29 31 Q31 34 33 31 Q31 36 29 31" fill="#9a5360" />
-    <path d="M31 36 Q27 40 23 37 M31 36 Q35 40 39 37" fill="none" stroke="#9a5360" stroke-width="1.2" stroke-linecap="round" />
-    <path d="M15 31 L7 30 M15 35 L7 37 M47 31 L55 30 M47 35 L55 37" fill="none" stroke="#9a5360" stroke-width="1.2" stroke-linecap="round" />
-    <path d="M19 43 Q31 39 43 43 L40 49 Q31 52 22 49z" fill="#a4f3cf" />
-    <path d="M29 43 l3-3 3 3-3 3z" fill="#ffe49a" />
+  <g fill="#76e0d1" opacity=".9">
+    <rect x="58" y="198" width="14" height="18" /><rect x="105" y="190" width="14" height="18" />
+    <rect x="229" y="174" width="15" height="18" /><rect x="270" y="174" width="15" height="18" />
+    <rect x="603" y="181" width="15" height="18" /><rect x="643" y="181" width="15" height="18" />
+    <rect x="733" y="155" width="15" height="18" /><rect x="776" y="155" width="15" height="18" />
+    <rect x="868" y="190" width="15" height="18" />
   </g>
-  <path d="M38 309h864" stroke="#ffffff" stroke-opacity=".14" />
-  <text x="40" y="333" fill="#caffdf" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">FOLLOW THE DASHED ROUTE · TAP A POSTCARD BELOW</text>
-  <text x="900" y="333" fill="#d5cbe6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" text-anchor="end">NOODLE · 01</text>
+
+  <g>
+    <rect x="335" y="151" width="226" height="105" rx="8" fill="#733f75" />
+    <rect x="325" y="142" width="246" height="20" rx="6" fill="#f07870" />
+    <path d="M339 162h218v9H339z" fill="#ffb36b" />
+    <rect x="356" y="178" width="79" height="66" rx="4" fill="#244a66" stroke="#83d7ca" stroke-width="3" />
+    <rect x="447" y="178" width="96" height="66" rx="4" fill="#233653" stroke="#ffcc78" stroke-width="3" />
+    <path d="M396 178v66M447 201h96M487 178v66" stroke="#a4f3cf" stroke-opacity=".7" stroke-width="2" />
+    <rect x="376" y="119" width="145" height="27" rx="7" fill="#f6c95d" />
+    <text x="448" y="137" text-anchor="middle" fill="#402750" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1">MOONBEAM CAFE</text>
+    <rect x="470" y="212" width="10" height="12" fill="#ffd77b" class="window-light" />
+  </g>
+
+  <rect x="7" y="253" width="926" height="48" fill="#96719a" />
+  <path d="M7 253h926M7 301h926" stroke="#ffd77b" stroke-opacity=".8" stroke-width="3" />
+  <path d="M7 281h926" stroke="#d8b8d5" stroke-opacity=".36" stroke-width="1" stroke-dasharray="5 8" />
+  <rect x="7" y="301" width="926" height="51" fill="url(#street)" />
+  <g fill="#b49ac7" opacity=".55">
+    <rect x="54" y="265" width="34" height="4" rx="2" /><rect x="166" y="284" width="24" height="4" rx="2" />
+    <rect x="538" y="265" width="28" height="4" rx="2" /><rect x="820" y="283" width="34" height="4" rx="2" />
+  </g>
+
+  <g transform="translate(742 112)" shape-rendering="crispEdges">
+    <rect x="-7" y="-5" width="48" height="64" rx="4" fill="#20294c" stroke="#85d9d4" stroke-width="3" />
+    <rect x="1" y="4" width="32" height="46" fill="#ffc96c" opacity=".7" />
+    <rect x="6" y="15" width="6" height="3" fill="#49366b" /><rect x="21" y="15" width="6" height="3" fill="#49366b" />
+    <g class="window-eyes" fill="#38284e"><rect x="7" y="15" width="5" height="6" /><rect x="21" y="15" width="5" height="6" /></g>
+    <path d="M15 25h5l-3 4z" fill="#e97473" />
+    <path d="M17 29v5m0-3-4 3m4-3 4 3" fill="none" stroke="#8c4e65" stroke-width="2" />
+    <rect x="7" y="36" width="17" height="4" fill="#f4a1a1" />
+  </g>
+
+  <g transform="translate(405 227)" shape-rendering="crispEdges">
+    <path class="friend-tail" d="M17 38q-18 6-13-10" fill="none" stroke="#b6a0db" stroke-width="6" stroke-linecap="square" />
+    <rect x="12" y="28" width="29" height="18" fill="#9d8bc8" />
+    <rect x="8" y="12" width="29" height="22" fill="#b8a2df" />
+    <rect x="8" y="4" width="9" height="12" fill="#b8a2df" /><rect x="29" y="4" width="9" height="12" fill="#b8a2df" />
+    <rect x="10" y="8" width="5" height="5" fill="#efb6c7" /><rect x="31" y="8" width="5" height="5" fill="#efb6c7" />
+    <g class="friend-eyes" fill="#342643"><rect x="15" y="20" width="4" height="4" /><rect x="28" y="20" width="4" height="4" /></g>
+    <path d="M20 27h6l-3 4z" fill="#f07f8b" />
+    <rect x="13" y="44" width="9" height="7" fill="#b8a2df" /><rect x="31" y="44" width="9" height="7" fill="#b8a2df" />
+    <rect x="2" y="52" width="45" height="5" rx="2" fill="#f0b65f" />
+    <rect x="6" y="57" width="5" height="6" fill="#684975" /><rect x="38" y="57" width="5" height="6" fill="#684975" />
+  </g>
+
+  <g transform="translate(677 207)" shape-rendering="crispEdges">
+    <circle cx="24" cy="12" r="12" fill="#efbd91" />
+    <path d="M12 12q1-14 13-13 12 1 13 13l-6-4-7 3-7-3z" fill="#342b55" />
+    <rect x="10" y="26" width="29" height="39" rx="7" fill="#41b6a7" />
+    <path d="M12 33 2 45M37 33l12-12" fill="none" stroke="#efbd91" stroke-width="8" stroke-linecap="square" />
+    <g class="wave-arm"><path d="M47 22 51 7" fill="none" stroke="#efbd91" stroke-width="8" stroke-linecap="square" /><rect x="47" y="1" width="10" height="9" rx="3" fill="#efbd91" /></g>
+    <path d="M15 63 12 82M33 63l4 19" stroke="#39436f" stroke-width="8" stroke-linecap="square" />
+    <rect x="4" y="79" width="17" height="6" rx="2" fill="#ffbd6e" /><rect x="31" y="79" width="17" height="6" rx="2" fill="#ffbd6e" />
+  </g>
+
+  <g class="walker" shape-rendering="crispEdges">
+    <g class="body-bob">
+      <path class="tail" d="M12 38q-15 8-11-9" fill="none" stroke="#f08b5e" stroke-width="7" stroke-linecap="square" />
+      <rect x="18" y="30" width="30" height="19" fill="url(#fur)" />
+      <rect x="9" y="10" width="33" height="27" fill="url(#fur)" />
+      <rect x="10" y="1" width="10" height="15" fill="#ffc274" /><rect x="32" y="1" width="10" height="15" fill="#ffc274" />
+      <rect x="12" y="5" width="5" height="7" fill="#e98079" /><rect x="35" y="5" width="5" height="7" fill="#e98079" />
+      <rect x="16" y="20" width="4" height="5" fill="#342744" /><rect x="31" y="20" width="4" height="5" fill="#342744" />
+      <rect x="23" y="27" width="7" height="4" fill="#a74b68" />
+      <rect x="15" y="34" width="34" height="5" fill="#69e0c3" />
+      <rect x="27" y="33" width="7" height="7" fill="#ffe47e" />
+      <g class="legs-a"><rect x="20" y="47" width="9" height="13" fill="#f08b5e" /><rect x="38" y="47" width="9" height="9" fill="#f08b5e" /><rect x="35" y="54" width="13" height="5" fill="#ffd07b" /></g>
+      <g class="legs-b"><rect x="20" y="47" width="9" height="9" fill="#f08b5e" /><rect x="26" y="54" width="13" height="5" fill="#ffd07b" /><rect x="38" y="47" width="9" height="13" fill="#f08b5e" /></g>
+    </g>
+  </g>
+
+  <g class="paw-hello" transform="translate(391 199)" filter="url(#softGlow)">
+    <path d="M12 0c-3 0-4 4-4 7-2-3-6-2-6 1 0 5 8 11 10 12 3-2 11-7 11-12 0-3-4-5-7-1 0-4-1-7-4-7z" fill="#ff9b9d" />
+  </g>
+  <g class="neighbor-hello" transform="translate(725 183)">
+    <rect x="0" y="0" width="39" height="21" rx="8" fill="#f7d56d" />
+    <path d="M10 21 7 27 17 21" fill="#f7d56d" />
+    <text x="19" y="15" text-anchor="middle" fill="#42315f" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="800">HI!</text>
+  </g>
+
+  <path d="M38 316h864" stroke="#ffffff" stroke-opacity=".18" />
+  <text x="40" y="339" fill="#d5c9f1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">BIT-CAT CITY · FOLLOW NOODLE'S EVENING STROLL</text>
+  <g transform="translate(862 327)" fill="#ffcf75"><rect x="0" y="0" width="6" height="6" /><rect x="9" y="0" width="6" height="6" /><rect x="18" y="0" width="6" height="6" /></g>
 </svg>
