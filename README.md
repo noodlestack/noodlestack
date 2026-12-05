@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1000&color=79C0FF&center=true&vCenter=true&width=620&lines=Turning+ideas+into+useful+software;Building+tools%2C+web+apps%2C+and+side+projects;Always+learning.+Always+shipping." alt="Typing animation: turning ideas into useful software" />
 
-[**Selected work**](#selected-work) · [**Toolbox**](#toolbox) · [**Contribution animation**](#the-contribution-arcade) · [**GitHub**](https://github.com/noodlestack)
+[**Start a side quest**](#-start-a-side-quest) · [**Selected work**](#selected-work) · [**Contribution arcade**](#the-contribution-arcade) · [**GitHub**](https://github.com/noodlestack)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
 
@@ -17,6 +17,61 @@
 </div>
 
 ---
+
+## 🎮 Start a side quest
+
+This profile is a tiny choose-your-own-adventure. **Tap a route to open it**, then follow the links to something you can actually try, download, or explore.
+
+<details>
+<summary><strong>🌲 I want to play with a real web experience</strong></summary>
+
+### Hoho.xo — plant a tiny holiday world
+
+Open the live experience, build a 3D ASCII tree, and share it with a QR link. You can leave an anonymous note too—no account needed.
+
+[**Launch Hoho.xo ↗**](https://hoho-xo.vercel.app) · [How it's built](https://github.com/noodlestack/Hoho.xo)
+
+</details>
+
+<details>
+<summary><strong>🐝 I want to try a desktop tool</strong></summary>
+
+### Beehaven — five agents, five isolated workspaces
+
+Download the Windows app and try its practice sandbox. Give coding agents separate worktrees, review their diffs, and run changes through a test-gated merge queue.
+
+[**Get Beehaven ↗**](https://github.com/noodlestack/beehaven/releases/latest) · [Tour the source ↗](https://github.com/noodlestack/beehaven)
+
+</details>
+
+<details>
+<summary><strong>🔍 I came to inspect the engineering</strong></summary>
+
+Pick a codebase and dig in:
+
+- [Beehaven](https://github.com/noodlestack/beehaven) — Rust, Tauri, isolated Git worktrees, and a merge queue.
+- [Hoho.xo](https://github.com/noodlestack/Hoho.xo) — Python, FastAPI, and a WebGL2 holiday experiment.
+- [KUVENTORY](https://github.com/noodlestack/KUVENTORY) — a TypeScript inventory and operations system.
+
+</details>
+
+<details>
+<summary><strong>🧩 I found the hidden engineering riddle</strong></summary>
+
+**Five coding agents enter one shared folder. They all pass their own tests, but their combined changes break the app. What was missing?**
+
+<details>
+<summary>Reveal the answer (and the reason Beehaven exists)</summary>
+
+Give each task an isolated Git worktree, then test the combined changes before merging. That's the problem Beehaven is built to make calmer.
+
+[**See the idea in action ↗**](https://github.com/noodlestack/beehaven/releases/latest)
+
+</details>
+
+</details>
+
+> **The profile-native bits:** those arrows are real links, the quest cards open and close when you tap them, and the snake below is an animated game. GitHub blocks JavaScript and iframes in READMEs, so this uses the interactions GitHub actually allows—not pretend buttons.
 
 ## A little about me
 
@@ -56,7 +111,7 @@ Git · GitHub Actions · Vite · Tailwind CSS · PostgreSQL
 
 ## The contribution arcade
 
-The snake below is generated from my GitHub contribution calendar and refreshed daily by GitHub Actions. Click it to explore my profile. 🐍
+Click the animation to visit my profile. GitHub Actions regenerates it daily from the contribution calendar. 🐍
 
 <a href="https://github.com/noodlestack">
   <picture>
@@ -69,7 +124,7 @@ The snake below is generated from my GitHub contribution calendar and refreshed 
 
 <div align="center">
 
-**Like building useful things too?** [Say hi on GitHub](https://github.com/noodlestack) · [Browse what I'm making](https://github.com/noodlestack?tab=repositories)
+**Which route did you take?** [Say hi on GitHub](https://github.com/noodlestack) · [Browse all projects](https://github.com/noodlestack?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
 
 <sub>Made with curiosity, code, and one very focused keyboard cat. 🐈</sub>
 
