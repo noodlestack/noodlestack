@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1000&color=79C0FF&center=true&vCenter=true&width=620&lines=Turning+ideas+into+useful+software;Building+tools%2C+web+apps%2C+and+side+projects;Always+learning.+Always+shipping." alt="Typing animation: turning ideas into useful software" />
 
-[**Adopt your pocket pal ↗**](https://noodlestack.github.io/noodlestack/) · [**Start a side quest**](#-start-a-side-quest) · [**Selected work**](#selected-work) · [**GitHub**](https://github.com/noodlestack)
+[**Meet Noodle**](#-the-readme-tamagotchi) · [**Choose a side quest**](#-start-a-side-quest) · [**Selected work**](#selected-work) · [**GitHub**](https://github.com/noodlestack)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
 
@@ -18,15 +18,110 @@
 
 ---
 
-## 🐾 Adopt a pocket pal
+## 🐾 The README Tamagotchi
 
-**Meet the Tamagotchi that lives just outside this README.** Choose a cat or dog, name it, feed it daily to build a streak, play, freshen up, and watch it earn a star collar. Your pet is saved privately in your browser—no login, tracking, or shared leaderboard.
+Meet **Noodle**, a tiny animated cat who lives right here on this page. Pick an action to open a little care scene; tap the day-of-week check-in for a fresh mini-quest.
 
 <div align="center">
 
-[**OPEN THE PET ADOPTION CENTER →**](https://noodlestack.github.io/noodlestack/)
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/pocket-pet.svg" width="100%" alt="Noodle the animated pocket cat, blinking beside a prompt to choose a care scene below" />
 
 </div>
+
+### Care controls · choose one to open
+
+<details>
+<summary><strong>🍓 Feed Noodle a treat</strong></summary>
+
+*crunch, crunch, purr* Noodle carefully accepts a tiny strawberry and gives you the slow-blink of trust. Today's treat: **one strawberry-shaped pixel**. 🍓
+
+</details>
+
+<details>
+<summary><strong>🧶 Play a yarn mini-game</strong></summary>
+
+Noodle's rules: the yarn is the mouse, the keyboard is a mountain, and the spacebar is lava. **You win by making Noodle laugh.**
+
+</details>
+
+<details>
+<summary><strong>🫧 Give Noodle a bubble bath</strong></summary>
+
+A brave splash, three bubbles, one dramatic shake. Noodle is now **97% fluffier** and pretending the bath was their idea.
+
+</details>
+
+<details>
+<summary><strong>🌙 Tuck Noodle in for a nap</strong></summary>
+
+Noodle curls up on the warmest part of the README. *purr... purr...* Come back when you need a small reminder to take a break, too.
+
+</details>
+
+<details>
+<summary><strong>📅 Open the seven-day check-in</strong></summary>
+
+Pick today's weekday to reveal its tiny quest. These are little story scenes—not a saved streak.
+
+<details>
+<summary>Monday · 🥣 Breakfast patrol</summary>
+
+Noodle inspects the breakfast bowl. **Mini-quest:** name one small thing you want to finish this week.
+
+</details>
+
+<details>
+<summary>Tuesday · 🧶 Yarn physics</summary>
+
+The yarn has escaped under the sofa. **Mini-quest:** find one tangled problem and make its first step smaller.
+
+</details>
+
+<details>
+<summary>Wednesday · 🪴 Window garden</summary>
+
+Noodle watches a little pixel plant grow. **Mini-quest:** learn one tiny thing and share it with someone.
+
+</details>
+
+<details>
+<summary>Thursday · 🫧 Fresh-paws day</summary>
+
+A bubble floats past; Noodle follows it with both eyes. **Mini-quest:** clean up one small corner of a project.
+
+</details>
+
+<details>
+<summary>Friday · 🎁 Mystery parcel</summary>
+
+A box arrives. It is, of course, another box. **Mini-quest:** ship something small instead of polishing it forever.
+
+</details>
+
+<details>
+<summary>Saturday · 🐟 Fish-shaped pixels</summary>
+
+Noodle has discovered the treat jar. **Mini-quest:** make something just because it's fun.
+
+</details>
+
+<details>
+<summary>Sunday · 💤 Slow-day mode</summary>
+
+Noodle is loafing. This is considered important work. **Mini-quest:** rest without turning it into another task.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>🔐 Noodle's secret drawer</strong></summary>
+
+You found it! Noodle's favorite programming language is **purr-l**. Their second favorite is the one that gets the job done. 🐈
+
+</details>
+
+> **The honest Tamagotchi limitation:** GitHub renders README content but blocks its JavaScript and doesn't save reader clicks. Noodle animates and these care controls open on tap, but the README cannot remember who fed them yesterday or keep a real per-visitor streak. The seven check-ins are a playful in-page ritual, not hidden tracking.
 
 ## 🎮 Start a side quest
 
@@ -80,8 +175,6 @@ Give each task an isolated Git worktree, then test the combined changes before m
 </details>
 
 </details>
-
-> **The profile-native bits:** those arrows are real links, the quest cards open and close when you tap them, and the snake below is an animated game. GitHub blocks JavaScript and iframes in READMEs, so this uses the interactions GitHub actually allows—not pretend buttons.
 
 ## A little about me
 
