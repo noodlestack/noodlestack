@@ -1,9 +1,9 @@
 <!--
-THESIS: A GitHub profile can read like a small adventure log, grounded in real work.
-OWN-WORLD: Dark field-journal panels, pixel details, forest green, mint, and a lime collector border.
-STORY: Meet the builder, scan the repos, then follow a living garden grown from weekly activity.
-FIRST VIEWPORT: Name and class card lead; the quest log follows; an animated contribution garden closes the page.
-FORM: Original RPG character sheet and night-garden artwork, generated as self-contained SVGs for this README.
+THESIS: A builder's card makes real projects the proof; it refuses invented levels, scores, and filler stats.
+OWN-WORLD: Screen-printed collector cards in cobalt, coral, marigold, and paper, with crisp ink lines and block-built art.
+STORY: Meet Michael, browse three real projects, then follow GitHub activity into a night garden.
+FIRST VIEWPORT: Native name and role lead, framed identity art follows, and three clearly linked project cards start the scroll.
+FORM: User-pinned character-card and garden references, rebuilt with real project content and a cobalt-coral palette.
 -->
 <div align="center">
 
@@ -11,46 +11,65 @@ FORM: Original RPG character sheet and night-garden artwork, generated as self-c
 
 ### Independent software builder · Philippines
 
-<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/output/character-sheet.svg" width="100%" alt="RPG-style character sheet with a pixelated profile avatar, live GitHub metrics, and six activity attributes." />
+I build practical tools, playful web experiences, and software for real-world workflows.
 
-Learning is a continuous process. I build practical developer tools, playful web experiences, and software for real-world workflows.
+<a href="https://github.com/noodlestack"><img src="https://img.shields.io/badge/GitHub-noodlestack-384DC5?style=flat-square&logo=github&logoColor=white" alt="GitHub: noodlestack" /></a>
+<a href="https://www.linkedin.com/in/michael-james-riambon-15b6a1307/"><img src="https://img.shields.io/badge/LinkedIn-connect-F2694E?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-noodlestack-1B5A3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/noodlestack)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-287A4F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/profile-card-print.svg" width="100%" alt="Screen-printed builder card in cobalt, coral, and marigold, with an original pixel cat at a laptop." />
 
-[**Quest log**](#quest-log) · [**Living garden**](#living-garden) · [**GitHub**](https://github.com/noodlestack)
+[Selected work](#selected-work) · [Contribution garden](#contribution-garden) · [GitHub](https://github.com/noodlestack)
 
 </div>
 
 ---
 
-## Quest log
+## Selected work
 
-| # | Repository | Quest | Language | ★ |
-| :-: | :-- | :-- | :-- | --: |
-| 01 | [Hoho.xo](https://github.com/noodlestack/Hoho.xo) | A shareable 3D ASCII holiday world with QR links and anonymous notes. | Python | 1 |
-| 02 | [Beehaven](https://github.com/noodlestack/beehaven) | Run coding agents in parallel, review their branches, and merge safely. | Rust | 0 |
-| 03 | [KUVENTORY](https://github.com/noodlestack/KUVENTORY) | Web-based inventory management for Kape Uno Bistro. | TypeScript | 0 |
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/noodlestack/beehaven">
+        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-beehaven-print.svg" width="100%" alt="Beehaven — run coding agents in parallel, review changes, and merge from one desktop cockpit." />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/noodlestack/Hoho.xo">
+        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-hoho-print.svg" width="100%" alt="Hoho.xo — a 3D ASCII holiday world with shareable QR links and anonymous notes." />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/noodlestack/KUVENTORY">
+        <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-kuventory-print.svg" width="100%" alt="KUVENTORY — web-based inventory management for Kape Uno Bistro." />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/noodlestack/beehaven"><strong>Beehaven</strong></a></td>
+    <td align="center"><a href="https://github.com/noodlestack/Hoho.xo"><strong>Hoho.xo</strong></a></td>
+    <td align="center"><a href="https://github.com/noodlestack/KUVENTORY"><strong>KUVENTORY</strong></a></td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>How the character stats work</strong></summary>
+<summary><strong>Tools behind the work</strong></summary>
 
-The card refreshes daily from public GitHub data. Numbers beside the attributes are real account metrics; the RPG scores and level are playful readings of those numbers. The garden grows one plant per contribution week.
+Rust · TypeScript · Python · React · FastAPI · Tauri · Supabase · WebGL
 
 </details>
 
-## Living garden
+## Contribution garden
 
 <a href="https://github.com/noodlestack?tab=overview">
-  <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/output/contribution-garden.svg" width="100%" alt="Animated night garden in Cagayan Valley, with a pixel cat walking past plants whose heights reflect weekly GitHub contributions." />
+  <img src="https://raw.githubusercontent.com/noodlestack/noodlestack/output/contribution-garden-print.svg" width="100%" alt="Animated Cagayan Valley night garden in cobalt, coral, and marigold, with one flower for each week of GitHub activity and a pixel cat walking along the path." />
 </a>
 
 <div align="center">
 
-<sub>Grown from the work, one week at a time · refreshed daily</sub>
+<sub>Flowers reflect weekly GitHub activity · refreshed daily</sub>
 
 <br />
 
-[↑ Back to top](#michael-james-g-riambon)
+[GitHub](https://github.com/noodlestack) · [LinkedIn](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
 
 </div>

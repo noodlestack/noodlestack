@@ -9,7 +9,7 @@ on:
       - main
     paths:
       - .github/workflows/snake.yml
-      - scripts/generate-profile-art.mjs
+      - scripts/generate-garden.mjs
 
 permissions:
   contents: write
@@ -26,14 +26,14 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake-green.svg?color_snake=%23A0C94E&color_dots=%23F1FAF3,%23C9E8D0,%2395D1A8,%235AAA74,%232E7D4F
-            dist/github-contribution-grid-snake-dark-green.svg?color_snake=%23C3F584&color_dots=%23151F18,%23243C2D,%23345F43,%2348895D,%2372B887
+            dist/github-contribution-grid-snake-cobalt.svg?color_snake=%23F2694E&color_dots=%23F7F0DD,%23F6C95F,%23F2694E,%238F9CF3,%23384DC5
+            dist/github-contribution-grid-snake-night.svg?color_snake=%23F6C95F&color_dots=%2326233D,%23312C50,%23384DC5,%238F9CF3,%23F2694E
 
       - name: Make generated assets writable
         run: sudo chown -R "$(id -u):$(id -g)" dist
 
-      - name: Generate character sheet and contribution garden
-        run: node scripts/generate-profile-art.mjs
+      - name: Generate contribution garden
+        run: node scripts/generate-garden.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}

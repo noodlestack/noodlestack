@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="300" viewBox="0 0 320 300" role="img" aria-labelledby="title desc">
+  <title id="title">Hoho.xo project card</title>
+  <desc id="desc">Hoho.xo is a shareable 3D ASCII holiday world with QR links and anonymous notes.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#26233D" opacity=".14"/></pattern>
+  </defs>
+  <path d="M7 7h306v286H7z" fill="#F7F0DD" stroke="#26233D" stroke-width="5"/>
+  <path d="M10 10h300v27H10z" fill="#384DC5"/>
+  <text x="22" y="29" fill="#F7F0DD" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">A SMALL WORLD TO SHARE</text>
+  <rect x="10" y="40" width="300" height="135" fill="#D6DDF7"/>
+  <rect x="10" y="40" width="300" height="135" fill="url(#dots)"/>
+  <path d="M153 56 105 112h96z" fill="#F2694E" stroke="#26233D" stroke-width="3"/>
+  <path d="m153 76-61 66h122z" fill="#F6C95F" stroke="#26233D" stroke-width="3"/>
+  <path d="m153 103-74 62h148z" fill="#384DC5" stroke="#26233D" stroke-width="3"/>
+  <path d="M143 165h20v10h-20z" fill="#26233D"/>
+  <path d="M126 107h10v10h-10zm42 12h10v10h-10zm-25 16h10v10h-10zm27 15h10v10h-10z" fill="#F7F0DD" stroke="#26233D" stroke-width="2"/>
+  <path d="M235 71h47v47h-47z" fill="#F7F0DD" stroke="#26233D" stroke-width="3"/>
+  <path d="M242 78h12v12h-12zm21 0h12v12h-12zm-21 21h12v12h-12zm18 0h5v5h-5zm9 7h5v5h-5z" fill="#26233D"/>
+  <path d="M10 181h300" stroke="#26233D" stroke-width="2"/>
+  <text x="22" y="212" fill="#26233D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Hoho.xo</text>
+  <text x="22" y="235" fill="#26233D" font-family="Arial, Helvetica, sans-serif" font-size="13">A 3D ASCII holiday world with shareable</text>
+  <text x="22" y="253" fill="#26233D" font-family="Arial, Helvetica, sans-serif" font-size="13">QR links and anonymous notes.</text>
+  <path d="M10 270h300" stroke="#26233D" stroke-width="2"/>
+  <text x="22" y="288" fill="#384DC5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">OPEN EXPERIENCE</text>
+  <path d="M283 280h18m-7-7 7 7-7 7" fill="none" stroke="#F2694E" stroke-width="3" stroke-linecap="square"/>
+</svg>
