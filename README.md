@@ -6,6 +6,8 @@
 
 **Tools that remove friction. Software built with care.**
 
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/profile-motion.svg" width="100%" alt="Animated software-builder banner: headlines cycle as a signal travels from idea to build to ship, beside a blinking terminal cursor" />
+
 [![GitHub](https://img.shields.io/badge/GitHub-noodlestack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/noodlestack)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
 

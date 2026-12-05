@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+  <title id="title">Build, ship, improve</title>
+  <desc id="desc">An animated software-builder banner. Three short headlines rotate while a signal travels from idea to build to ship beside a small build-loop console.</desc>
+  <style>
+    .headline-one, .headline-two, .headline-three { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 27px; font-weight: 750; fill: #fff0c8; }
+    .headline-one { opacity: 1; animation: headline-one 9s steps(1, end) infinite; }
+    .headline-two { opacity: 0; animation: headline-two 9s steps(1, end) infinite; }
+    .headline-three { opacity: 0; animation: headline-three 9s steps(1, end) infinite; }
+    .signal { animation: travel 5.4s cubic-bezier(.42, 0, .58, 1) infinite; transform-box: view-box; transform-origin: 0 0; }
+    .stage { animation: stage-pulse 5.4s steps(2, end) infinite; transform-box: fill-box; transform-origin: center; }
+    .stage-build { animation-delay: 1.8s; }
+    .stage-ship { animation-delay: 3.6s; }
+    .cursor { animation: blink .9s steps(2, end) infinite; }
+    .loop-dot { animation: loop-dot 4.8s steps(2, end) infinite; transform-box: fill-box; transform-origin: center; }
+    .loop-two { animation-delay: 1.2s; }
+    .loop-three { animation-delay: 2.4s; }
+    .loop-four { animation-delay: 3.6s; }
+    @keyframes headline-one { 0%, 30% { opacity: 1; } 34%, 96% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes headline-two { 0%, 32% { opacity: 0; } 36%, 62% { opacity: 1; } 66%, 100% { opacity: 0; } }
+    @keyframes headline-three { 0%, 64% { opacity: 0; } 68%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes travel { 0% { transform: translateX(0); } 50% { transform: translateX(338px); } 100% { transform: translateX(0); } }
+    @keyframes stage-pulse { 0%, 25% { transform: scale(1); opacity: .7; } 40%, 60% { transform: scale(1.18); opacity: 1; } 75%, 100% { transform: scale(1); opacity: .7; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes loop-dot { 0%, 18% { opacity: .45; transform: scale(.85); } 35%, 58% { opacity: 1; transform: scale(1.12); } 75%, 100% { opacity: .45; transform: scale(.85); } }
+    @media (prefers-reduced-motion: reduce) {
+      .headline-one, .headline-two, .headline-three, .signal, .stage, .cursor, .loop-dot { animation: none; }
+      .headline-one { opacity: 1; }
+      .headline-two, .headline-three { opacity: 0; }
+      .signal { transform: translateX(0); }
+      .stage { opacity: 1; }
+      .cursor { opacity: 1; }
+    }
+  </style>
+  <g shape-rendering="geometricPrecision">
+    <rect x="1" y="1" width="958" height="258" rx="14" fill="#101326" stroke="#69538b" stroke-width="2" />
+    <rect x="3" y="3" width="954" height="31" rx="12" fill="#211a39" />
+    <path d="M4 28h952" stroke="#3b3458" stroke-width="1" />
+    <circle cx="21" cy="18" r="4" fill="#f07870" /><circle cx="37" cy="18" r="4" fill="#f6ca68" /><circle cx="53" cy="18" r="4" fill="#81e0c1" />
+    <text x="70" y="22" fill="#dbc5ec" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1">NOODLESTACK / BUILDER PROFILE</text>
+    <text x="934" y="22" text-anchor="end" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1">BUILD · SHIP · IMPROVE</text>
+
+    <text x="42" y="72" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.5">INDEPENDENT SOFTWARE BUILDER</text>
+    <text class="headline-one" x="42" y="117">Build tools that help.</text>
+    <text class="headline-two" x="42" y="117">Turn ideas into software.</text>
+    <text class="headline-three" x="42" y="117">Ship with care. Improve.</text>
+    <text x="42" y="144" fill="#c6c6df" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">Useful tools, thoughtful products, one good build at a time.</text>
+
+    <path d="M72 196H412" stroke="#51466f" stroke-width="3" />
+    <rect x="72" y="194.5" width="340" height="3" rx="1.5" fill="#81e0c1" opacity=".55" />
+    <circle class="stage" cx="72" cy="196" r="11" fill="#17182d" stroke="#c29bff" stroke-width="3" />
+    <circle class="stage stage-build" cx="242" cy="196" r="11" fill="#17182d" stroke="#81e0c1" stroke-width="3" />
+    <circle class="stage stage-ship" cx="412" cy="196" r="11" fill="#17182d" stroke="#f39c52" stroke-width="3" />
+    <g class="signal"><circle cx="72" cy="196" r="4" fill="#fff0c8" stroke="#101326" stroke-width="1" /></g>
+    <text x="72" y="225" text-anchor="middle" fill="#c29bff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="800" letter-spacing="1">IDEA</text>
+    <text x="242" y="225" text-anchor="middle" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="800" letter-spacing="1">BUILD</text>
+    <text x="412" y="225" text-anchor="middle" fill="#f39c52" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="800" letter-spacing="1">SHIP</text>
+
+    <rect x="536" y="48" width="386" height="177" rx="8" fill="#17182d" stroke="#51466f" stroke-width="1.5" />
+    <path d="M537 79h384" stroke="#51466f" stroke-width="1" />
+    <text x="555" y="69" fill="#fff0c8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1">THE BUILD LOOP</text>
+    <text x="900" y="69" text-anchor="end" fill="#8992b5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8">A WORKING METHOD</text>
+
+    <circle class="loop-dot" cx="563" cy="101" r="3" fill="#c29bff" />
+    <circle class="loop-dot loop-two" cx="563" cy="129" r="3" fill="#81e0c1" />
+    <circle class="loop-dot loop-three" cx="563" cy="157" r="3" fill="#f6ca68" />
+    <circle class="loop-dot loop-four" cx="563" cy="185" r="3" fill="#f39c52" />
+    <text x="579" y="105" fill="#c6c6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">01  find a real problem</text>
+    <text x="579" y="133" fill="#c6c6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">02  make it useful</text>
+    <text x="579" y="161" fill="#c6c6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">03  refine the details</text>
+    <text x="579" y="189" fill="#c6c6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">04  ship and improve</text>
+    <text x="555" y="211" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9">$ next_</text>
+    <rect class="cursor" x="591" y="202" width="6" height="10" fill="#f6ca68" />
+  </g>
+</svg>
