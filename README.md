@@ -56,12 +56,14 @@ Git · GitHub Actions · Vite · Tailwind CSS · PostgreSQL
 
 ## The contribution arcade
 
-The snake below is generated from my GitHub contribution calendar and refreshed daily by GitHub Actions. Its image is also a link back to my profile—go on, follow the trail. 🐍
+The snake below is generated from my GitHub contribution calendar and refreshed daily by GitHub Actions. Click it to explore my profile. 🐍
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noodlestack/noodlestack/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Animated snake game following my GitHub contribution calendar" src="https://raw.githubusercontent.com/noodlestack/noodlestack/output/github-contribution-grid-snake.svg" />
-</picture>
+<a href="https://github.com/noodlestack">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noodlestack/noodlestack/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Animated snake game following my GitHub contribution calendar" src="https://raw.githubusercontent.com/noodlestack/noodlestack/output/github-contribution-grid-snake.svg" />
+  </picture>
+</a>
 
 ---
 
