@@ -1,74 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
-  <title id="title">Build, ship, improve</title>
-  <desc id="desc">An animated software-builder banner. Three short headlines rotate while a signal travels from idea to build to ship beside a small build-loop console.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">A builder's desk</title>
+  <desc id="desc">A hand-drawn studio scene with a laptop, open notebook, desk lamp, coffee cup, and plant. A line writes itself in the notebook while steam curls up and the code cursor blinks.</desc>
   <style>
-    .headline-one, .headline-two, .headline-three { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 27px; font-weight: 750; fill: #fff0c8; }
-    .headline-one { opacity: 1; animation: headline-one 9s steps(1, end) infinite; }
-    .headline-two { opacity: 0; animation: headline-two 9s steps(1, end) infinite; }
-    .headline-three { opacity: 0; animation: headline-three 9s steps(1, end) infinite; }
-    .signal { animation: travel 5.4s cubic-bezier(.42, 0, .58, 1) infinite; transform-box: view-box; transform-origin: 0 0; }
-    .stage { animation: stage-pulse 5.4s steps(2, end) infinite; transform-box: fill-box; transform-origin: center; }
-    .stage-build { animation-delay: 1.8s; }
-    .stage-ship { animation-delay: 3.6s; }
-    .cursor { animation: blink .9s steps(2, end) infinite; }
-    .loop-dot { animation: loop-dot 4.8s steps(2, end) infinite; transform-box: fill-box; transform-origin: center; }
-    .loop-two { animation-delay: 1.2s; }
-    .loop-three { animation-delay: 2.4s; }
-    .loop-four { animation-delay: 3.6s; }
-    @keyframes headline-one { 0%, 30% { opacity: 1; } 34%, 96% { opacity: 0; } 100% { opacity: 1; } }
-    @keyframes headline-two { 0%, 32% { opacity: 0; } 36%, 62% { opacity: 1; } 66%, 100% { opacity: 0; } }
-    @keyframes headline-three { 0%, 64% { opacity: 0; } 68%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    @keyframes travel { 0% { transform: translateX(0); } 50% { transform: translateX(338px); } 100% { transform: translateX(0); } }
-    @keyframes stage-pulse { 0%, 25% { transform: scale(1); opacity: .7; } 40%, 60% { transform: scale(1.18); opacity: 1; } 75%, 100% { transform: scale(1); opacity: .7; } }
-    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes loop-dot { 0%, 18% { opacity: .45; transform: scale(.85); } 35%, 58% { opacity: 1; transform: scale(1.12); } 75%, 100% { opacity: .45; transform: scale(.85); } }
+    .steam { animation: steam 3.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+    .steam-two { animation-delay: -1.9s; }
+    .screen-cursor { animation: blink .95s steps(2, end) infinite; }
+    .note-line { stroke-dasharray: 92; stroke-dashoffset: 0; animation: write 6.4s ease-in-out infinite; }
+    .leaf-sway { animation: sway 5.2s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+    .lamp-light { animation: glow 5.2s ease-in-out infinite; }
+    @keyframes steam { 0% { opacity: 0; transform: translateY(7px) scale(.85); } 25% { opacity: .58; } 70% { opacity: .3; } 100% { opacity: 0; transform: translateY(-17px) scale(1.04); } }
+    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+    @keyframes write { 0%, 12% { stroke-dashoffset: 92; } 48%, 74% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -92; } }
+    @keyframes sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(3deg); } }
+    @keyframes glow { 0%, 100% { opacity: .17; } 50% { opacity: .25; } }
     @media (prefers-reduced-motion: reduce) {
-      .headline-one, .headline-two, .headline-three, .signal, .stage, .cursor, .loop-dot { animation: none; }
-      .headline-one { opacity: 1; }
-      .headline-two, .headline-three { opacity: 0; }
-      .signal { transform: translateX(0); }
-      .stage { opacity: 1; }
-      .cursor { opacity: 1; }
+      .steam, .screen-cursor, .note-line, .leaf-sway, .lamp-light { animation: none; }
+      .steam { opacity: .4; }
+      .screen-cursor { opacity: 1; }
+      .note-line { stroke-dashoffset: 0; }
     }
   </style>
-  <g shape-rendering="geometricPrecision">
-    <rect x="1" y="1" width="958" height="258" rx="14" fill="#101326" stroke="#69538b" stroke-width="2" />
-    <rect x="3" y="3" width="954" height="31" rx="12" fill="#211a39" />
-    <path d="M4 28h952" stroke="#3b3458" stroke-width="1" />
-    <circle cx="21" cy="18" r="4" fill="#f07870" /><circle cx="37" cy="18" r="4" fill="#f6ca68" /><circle cx="53" cy="18" r="4" fill="#81e0c1" />
-    <text x="70" y="22" fill="#dbc5ec" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1">NOODLESTACK / BUILDER PROFILE</text>
-    <text x="934" y="22" text-anchor="end" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1">BUILD · SHIP · IMPROVE</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect width="960" height="280" fill="#f2ead8" />
+    <path d="M0 203c130-7 214 5 331 0 139-7 230 7 367 0 92-5 166-3 262 0v77H0z" fill="#d8bd98" />
+    <path d="M0 219c159-5 292 5 443 0 198-6 341 7 517 0" fill="none" stroke="#b68c68" stroke-width="2" opacity=".55" />
+    <path d="M0 266c125-4 224 3 348 0m242-1c111-4 234 4 370 0" fill="none" stroke="#bd956f" stroke-width="2" opacity=".55" />
+    <g fill="#d4c6a9" opacity=".6">
+      <circle cx="72" cy="42" r="1.7" /><circle cx="103" cy="61" r="1.2" /><circle cx="167" cy="35" r="1.5" /><circle cx="390" cy="29" r="1.3" />
+      <circle cx="682" cy="39" r="1.5" /><circle cx="717" cy="27" r="1.1" /><circle cx="916" cy="70" r="1.7" /><circle cx="851" cy="43" r="1.3" />
+      <circle cx="55" cy="132" r="1.2" /><circle cx="333" cy="83" r="1.4" /><circle cx="712" cy="153" r="1.2" /><circle cx="911" cy="161" r="1.5" />
+    </g>
 
-    <text x="42" y="72" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.5">INDEPENDENT SOFTWARE BUILDER</text>
-    <text class="headline-one" x="42" y="117">Build tools that help.</text>
-    <text class="headline-two" x="42" y="117">Turn ideas into software.</text>
-    <text class="headline-three" x="42" y="117">Ship with care. Improve.</text>
-    <text x="42" y="144" fill="#c6c6df" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">Useful tools, thoughtful products, one good build at a time.</text>
+    <path class="lamp-light" d="M286 82 351 88 424 205H201z" fill="#f3c761" />
+    <g fill="none" stroke="#29364b">
+      <path d="M221 208c6-53 21-93 54-119 15-12 30-17 49-18" stroke-width="8" />
+      <path d="M220 207c7-51 23-91 56-116 13-10 29-16 46-17" stroke="#778293" stroke-width="2.2" />
+    </g>
+    <path d="m297 54 58 7-19 34-65-9z" fill="#d9684c" stroke="#29364b" stroke-width="4" />
+    <path d="m299 55 55 7-5 8-54-7z" fill="#ed8a60" />
+    <ellipse cx="220" cy="210" rx="25" ry="6" fill="#667184" stroke="#29364b" stroke-width="3" />
+    <path d="M205 211c7 5 24 6 31 0" fill="none" stroke="#29364b" stroke-width="2" />
 
-    <path d="M72 196H412" stroke="#51466f" stroke-width="3" />
-    <rect x="72" y="194.5" width="340" height="3" rx="1.5" fill="#81e0c1" opacity=".55" />
-    <circle class="stage" cx="72" cy="196" r="11" fill="#17182d" stroke="#c29bff" stroke-width="3" />
-    <circle class="stage stage-build" cx="242" cy="196" r="11" fill="#17182d" stroke="#81e0c1" stroke-width="3" />
-    <circle class="stage stage-ship" cx="412" cy="196" r="11" fill="#17182d" stroke="#f39c52" stroke-width="3" />
-    <g class="signal"><circle cx="72" cy="196" r="4" fill="#fff0c8" stroke="#101326" stroke-width="1" /></g>
-    <text x="72" y="225" text-anchor="middle" fill="#c29bff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="800" letter-spacing="1">IDEA</text>
-    <text x="242" y="225" text-anchor="middle" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="800" letter-spacing="1">BUILD</text>
-    <text x="412" y="225" text-anchor="middle" fill="#f39c52" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="800" letter-spacing="1">SHIP</text>
+    <path d="M95 194 307 184q7 1 8 8l-5 42-212 7q-8 0-7-8z" fill="#f8f2e3" stroke="#29364b" stroke-width="3" />
+    <path d="m100 198 100-4 2 37-102 4z" fill="#fffaf0" stroke="#887c6b" stroke-width="1.7" />
+    <path d="m204 194 97-4-4 37-92 4z" fill="#eee3cd" stroke="#887c6b" stroke-width="1.7" />
+    <path d="M202 196q-4 19 2 38" fill="none" stroke="#b49b7c" stroke-width="2" />
+    <path d="M115 207c20-5 35 1 48-3m-45 12c12-4 27-1 35-4m28-8c12-3 22-2 28-5" fill="none" stroke="#71829a" stroke-width="2" opacity=".65" />
+    <path class="note-line" d="M222 212c11-8 20 8 30 0s18 6 28-2" fill="none" stroke="#d9684c" stroke-width="3" />
+    <path d="m138 240 82-3" fill="none" stroke="#d5c7aa" stroke-width="2" />
+    <g transform="rotate(-8 83 225)">
+      <path d="M50 226 152 215l3 7-102 12z" fill="#e6b24e" stroke="#29364b" stroke-width="2.5" />
+      <path d="m50 226-10 5 13 3" fill="#f3d9a1" stroke="#29364b" stroke-width="2" />
+      <path d="m148 216 7 6-4 1z" fill="#d9684c" />
+    </g>
 
-    <rect x="536" y="48" width="386" height="177" rx="8" fill="#17182d" stroke="#51466f" stroke-width="1.5" />
-    <path d="M537 79h384" stroke="#51466f" stroke-width="1" />
-    <text x="555" y="69" fill="#fff0c8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1">THE BUILD LOOP</text>
-    <text x="900" y="69" text-anchor="end" fill="#8992b5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8">A WORKING METHOD</text>
+    <path d="M382 60q0-6 7-6h295q7 0 7 7v125H382z" fill="#303b50" stroke="#29364b" stroke-width="4" />
+    <path d="M393 69h287v104H393z" fill="#f7f1e4" />
+    <path d="M393 69h287v15H393z" fill="#d6d5ca" />
+    <circle cx="405" cy="76.5" r="3" fill="#d9684c" /><circle cx="416" cy="76.5" r="3" fill="#e6b24e" /><circle cx="427" cy="76.5" r="3" fill="#668e79" />
+    <path d="M414 98h44m-27 12h74m-91 13h34m48-1h62m-143 13h69m-47 13h45m31 0h46" fill="none" stroke="#758195" stroke-width="3.2" />
+    <path d="M469 98h52m-18 12h33m-69 25h36m-12 13h59" fill="none" stroke="#d9684c" stroke-width="3" />
+    <path d="M521 98h33m-16 25h45m-59 13h39" fill="none" stroke="#508d84" stroke-width="3" />
+    <path d="M610 110h33m-45 26h46" fill="none" stroke="#577fb1" stroke-width="3" />
+    <rect class="screen-cursor" x="582" y="143" width="3" height="13" fill="#d9684c" />
+    <path d="m368 186 328 0 28 18q3 4-5 5H349q-8 0-4-5z" fill="#aeb3b1" stroke="#29364b" stroke-width="3" />
+    <path d="M382 191h294" fill="none" stroke="#e9e5d9" stroke-width="2" />
+    <path d="M407 198h21m9 0h21m9 0h21m9 0h21m9 0h21m9 0h21m9 0h21m9 0h21m9 0h21" fill="none" stroke="#748092" stroke-width="2" />
+    <path d="m493 203 71 0-8 4h-55z" fill="#8994a1" stroke="#29364b" stroke-width="1.5" />
 
-    <circle class="loop-dot" cx="563" cy="101" r="3" fill="#c29bff" />
-    <circle class="loop-dot loop-two" cx="563" cy="129" r="3" fill="#81e0c1" />
-    <circle class="loop-dot loop-three" cx="563" cy="157" r="3" fill="#f6ca68" />
-    <circle class="loop-dot loop-four" cx="563" cy="185" r="3" fill="#f39c52" />
-    <text x="579" y="105" fill="#c6c6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">01  find a real problem</text>
-    <text x="579" y="133" fill="#c6c6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">02  make it useful</text>
-    <text x="579" y="161" fill="#c6c6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">03  refine the details</text>
-    <text x="579" y="189" fill="#c6c6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">04  ship and improve</text>
-    <text x="555" y="211" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9">$ next_</text>
-    <rect class="cursor" x="591" y="202" width="6" height="10" fill="#f6ca68" />
+    <path d="M726 194h62v22q-5 12-29 12t-29-12z" fill="#f5f0e2" stroke="#29364b" stroke-width="3" />
+    <path d="M788 199q21-2 17 12-2 8-18 6" fill="none" stroke="#29364b" stroke-width="4" />
+    <path d="M732 202h51" fill="none" stroke="#d9684c" stroke-width="3" />
+    <path class="steam" d="M744 187c-10-10 10-13 0-25-5-6 0-11 4-15" fill="none" stroke="#72899a" stroke-width="3" />
+    <path class="steam steam-two" d="M769 188c-10-9 8-13 1-22-4-5 0-10 4-13" fill="none" stroke="#72899a" stroke-width="2.5" />
+
+    <path d="M874 216h58l-5 24h-48z" fill="#d9684c" stroke="#29364b" stroke-width="3" />
+    <path d="M871 216q32 8 64 0" fill="none" stroke="#29364b" stroke-width="3" />
+    <path d="M901 216c-2-26-2-44 2-65m-2 36c-13-15-22-22-33-23m34 14c13-19 21-26 31-29m-32 48c-13-13-20-17-31-18m32 3c12-12 18-16 27-19" fill="none" stroke="#4f725c" stroke-width="4" />
+    <g class="leaf-sway" fill="#7f9b70" stroke="#395e4d" stroke-width="2.5">
+      <path d="M899 186c-17-2-25-12-25-25 16 1 26 10 25 25z" />
+      <path d="M903 169c-3-15 3-27 15-33 4 15-2 27-15 33z" />
+      <path d="M902 194c12-16 24-19 36-14-6 14-18 19-36 14z" />
+      <path d="M901 203c-17-9-24-19-22-31 16 6 23 16 22 31z" />
+    </g>
+
+    <path d="M18 248c103-4 191 6 291 1m18-1c147-3 271 4 417 1m22-1c52-2 100 2 169 0" fill="none" stroke="#a77d5d" stroke-width="2" opacity=".65" />
+    <path d="M55 44q13-9 24 0m-9-10 4 18m721-11q9-8 19 0m-8-7 2 14" fill="none" stroke="#d9684c" stroke-width="2" opacity=".55" />
   </g>
 </svg>
