@@ -8,6 +8,8 @@
 
 [**Selected work**](#selected-work) · [**Toolbox**](#toolbox) · [**Contribution animation**](#the-contribution-arcade) · [**GitHub**](https://github.com/noodlestack)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
+
 <br />
 
 <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="155" alt="A cat typing on a laptop" />
