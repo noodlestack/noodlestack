@@ -4,7 +4,7 @@
 
 ### Independent software builder · Philippines
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1100&color=79C0FF&center=true&vCenter=true&width=620&lines=Building+tools+that+remove+friction;Making+useful+software+with+care;Learning+continuously%2C+shipping+thoughtfully" alt="Animated tagline: building useful software, with care" />
+**Tools that remove friction. Software built with care.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-noodlestack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/noodlestack)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
@@ -17,7 +17,7 @@
 
 ## About
 
-I build practical software, developer tools, and playful web experiences. I care about making ambitious ideas useful, dependable, and good to use.
+I build practical software and developer tools, with occasional playful web experiences. I'm interested in making ambitious ideas useful, dependable, and good to use.
 
 ## Featured projects
 
@@ -45,13 +45,7 @@ I build practical software, developer tools, and playful web experiences. I care
 
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/noodlestack">
-    <img src="https://streak-stats.demolab.com?user=noodlestack&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for noodlestack" />
-  </a>
-</p>
-
-<p align="center">My contribution graph, animated by GitHub Actions:</p>
+My contribution graph, animated by GitHub Actions:
 
 <a href="https://github.com/noodlestack">
   <picture>
