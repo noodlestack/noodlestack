@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="64" viewBox="0 0 960 64" role="img" aria-labelledby="title desc">
+  <title id="title">Build, experiment, share, ship</title>
+  <desc id="desc">A seamless animated green ticker. Motion stops for reduced-motion preferences.</desc>
+  <style>
+    .track { animation: scroll 30s linear infinite; }
+    @keyframes scroll { to { transform: translateX(-860px); } }
+    @media (prefers-reduced-motion: reduce) { .track { animation: none; } }
+  </style>
+  <rect width="960" height="64" fill="#62CC80" />
+  <path d="M0 1H960M0 63H960" stroke="#17472E" stroke-width="2" />
+  <g class="track" fill="#102D20" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5">
+    <text x="28" y="40" textLength="860" lengthAdjust="spacingAndGlyphs">// — BUILD  •  EXPERIMENT  •  SHARE  •  SHIP — //</text>
+    <text x="888" y="40" textLength="860" lengthAdjust="spacingAndGlyphs">// — BUILD  •  EXPERIMENT  •  SHARE  •  SHIP — //</text>
+  </g>
+</svg>

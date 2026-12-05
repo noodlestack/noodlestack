@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="410" viewBox="0 0 320 410" role="img" aria-labelledby="title desc">
+  <title id="title">KUVENTORY project card</title>
+  <desc id="desc">A mint grid card for KUVENTORY, inventory and operations management for a neighborhood bistro.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#438B5A" stroke-width="1" opacity=".22" /></pattern>
+    <clipPath id="card"><rect x="1.5" y="1.5" width="317" height="407" rx="19" /></clipPath>
+  </defs>
+  <rect x="1.5" y="1.5" width="317" height="407" rx="19" fill="#B8E8BE" stroke="#16432C" stroke-width="2" />
+  <g clip-path="url(#card)"><rect width="320" height="410" fill="url(#grid)" /></g>
+  <g stroke="#16432C" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(60 46) scale(.75)" fill="none">
+      <path d="M13 18h222v92H13z" fill="#F3F8E9" stroke-width="2" />
+      <path d="M13 51h222M13 81h222" stroke-width="2" />
+      <path d="M66 18v92m58-92v92m58-92v92" stroke-width="1.5" opacity=".65" />
+      <rect x="25" y="27" width="29" height="18" rx="3" fill="#D9EF75" stroke-width="1.5" />
+      <rect x="79" y="58" width="31" height="17" rx="3" fill="#8FD5A0" stroke-width="1.5" />
+      <rect x="137" y="27" width="33" height="18" rx="3" fill="#F1D878" stroke-width="1.5" />
+      <rect x="190" y="88" width="32" height="15" rx="3" fill="#B8E8BE" stroke-width="1.5" />
+      <path d="M24 126h202" stroke="#16432C" stroke-width="3" />
+      <path d="M42 110v17m164-17v17" stroke="#16432C" stroke-width="3" />
+    </g>
+    <text x="24" y="202" fill="#102D20" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">KUVENTORY</text>
+    <text x="24" y="233" fill="#102D20" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16">Inventory and operations</text>
+    <text x="24" y="255" fill="#102D20" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16">for a neighborhood bistro.</text>
+    <path d="M24 286H296" fill="none" stroke-width="1.5" opacity=".55" />
+    <text x="24" y="339" fill="#102D20" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.1">OPEN REPOSITORY</text>
+    <circle cx="271" cy="334" r="23" fill="#F3F8E9" stroke-width="1.7" />
+    <path d="M260 334h21m-8-8 8 8-8 8" fill="none" stroke-width="2.3" />
+  </g>
+</svg>
