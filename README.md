@@ -1,3 +1,10 @@
+<!--
+THESIS: A profile should feel like a small creative studio, not a stats dump.
+OWN-WORLD: Saturated periwinkle, fine grid, dark ink, thin rounded outlines, and compact project cards.
+STORY: Visitors discover useful tools, playful web worlds, and practical software, then open a project.
+FIRST VIEWPORT: Name and role lead into a moving ticker and a three-card showcase with direct project links.
+FORM: GEAR-inspired portfolio cards translated into README-native SVG and anchors; original artwork, no scripts.
+-->
 <div align="center">
 
 # Michael James G. Riambon
@@ -6,12 +13,12 @@
 
 **Tools that remove friction. Software built with care.**
 
-<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/workbench-motion.svg" width="100%" alt="Hand-illustrated animated work desk: a laptop cursor blinks, a notebook line is drawn, coffee steam curls upward, and a desk plant sways" />
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/profile-ticker.svg" width="100%" alt="A looping ticker reading Build, experiment, ship with care." />
 
 [![GitHub](https://img.shields.io/badge/GitHub-noodlestack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/noodlestack)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
 
-[**Featured projects**](#featured-projects) · [**Tech stack**](#tech-stack) · [**GitHub activity**](#github-activity) · [**Connect**](#connect)
+[**About**](#about) · [**Featured projects**](#featured-projects) · [**Tech stack**](#tech-stack) · [**GitHub activity**](#github-activity) · [**Connect**](#connect)
 
 </div>
 
@@ -23,11 +30,19 @@ I build practical software and developer tools, with occasional playful web expe
 
 ## Featured projects
 
-| Project | What it does | Explore |
-| :-- | :-- | :-- |
-| **Beehaven** | A desktop cockpit for running coding agents in parallel, reviewing their changes, and merging safely. | [Try the app](https://github.com/noodlestack/beehaven/releases/latest) · [Source](https://github.com/noodlestack/beehaven) |
-| **Hoho.xo** | A 3D ASCII holiday experience with shareable QR links and anonymous notes. | [Open it](https://hoho-xo.vercel.app) · [Source](https://github.com/noodlestack/Hoho.xo) |
-| **KUVENTORY** | Inventory and operations management for a neighborhood bistro. | [Explore the project](https://github.com/noodlestack/KUVENTORY) |
+Three projects at the intersection of practical software and playful engineering.
+
+<p align="center">
+  <a href="https://github.com/noodlestack/beehaven"><img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-beehaven-card.svg" width="32%" alt="Beehaven — a desktop cockpit for running coding agents in parallel, reviewing their changes, and merging safely. Opens the source repository." /></a>
+  <a href="https://hoho-xo.vercel.app"><img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-hoho-card.svg" width="32%" alt="Hoho.xo — a 3D ASCII holiday experience with shareable QR links and anonymous notes. Opens the live experience." /></a>
+  <a href="https://github.com/noodlestack/KUVENTORY"><img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/project-kuventory-card.svg" width="32%" alt="KUVENTORY — inventory and operations management for a neighborhood bistro. Opens the source repository." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/noodlestack/beehaven/releases/latest">Try Beehaven</a> ·
+  <a href="https://github.com/noodlestack/Hoho.xo">Hoho.xo source</a> ·
+  <a href="https://github.com/noodlestack/KUVENTORY">KUVENTORY source</a>
+</p>
 
 ## Tech stack
 
