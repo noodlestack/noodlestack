@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile art and contribution snake
 
 on:
   schedule:
@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - .github/workflows/snake.yml
+      - scripts/generate-profile-art.mjs
 
 permissions:
   contents: write
@@ -17,7 +18,10 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate snake animation
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -25,7 +29,13 @@ jobs:
             dist/github-contribution-grid-snake-green.svg?color_snake=%23A0C94E&color_dots=%23F1FAF3,%23C9E8D0,%2395D1A8,%235AAA74,%232E7D4F
             dist/github-contribution-grid-snake-dark-green.svg?color_snake=%23C3F584&color_dots=%23151F18,%23243C2D,%23345F43,%2348895D,%2372B887
 
-      - name: Publish animation to output branch
+      - name: Generate character sheet and contribution garden
+        run: node scripts/generate-profile-art.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+
+      - name: Publish profile art
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
