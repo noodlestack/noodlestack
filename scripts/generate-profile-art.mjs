@@ -193,12 +193,12 @@ const plants = weekTotals.map((count, index) => {
       <path d="M${x.toFixed(1)} ${(top + height * .7).toFixed(1)} q${(direction * -7).toFixed(1)} -6 ${(direction * -12).toFixed(1)} -3 q${(direction * 5).toFixed(1)} 7 ${(direction * 12).toFixed(1)} 3" fill="${color}"/>` : ""}
   </g>`;
 }).join("");
-const stars = [
+const nightStars = [
   [92, 66, 1.4], [144, 104, 1], [212, 72, 1.2], [278, 126, 1.5], [351, 84, 1],
   [417, 110, 1.2], [492, 64, 1.5], [558, 94, 1], [624, 128, 1.4], [706, 75, 1],
   [790, 106, 1.2], [862, 62, 1.5], [910, 124, 1], [535, 151, .9], [325, 154, .9],
 ];
-const starMarkup = stars.map(([x, y, radius], index) => `<circle cx="${x}" cy="${y}" r="${radius}" fill="#E5F3DD" opacity="${index % 3 === 0 ? ".9" : ".58"}"/>`).join("");
+const starMarkup = nightStars.map(([x, y, radius], index) => `<circle cx="${x}" cy="${y}" r="${radius}" fill="#E5F3DD" opacity="${index % 3 === 0 ? ".9" : ".58"}"/>`).join("");
 const garden = `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" aria-labelledby="title desc">
   <title id="title">${year} contribution garden · ${calendar.totalContributions} contributions</title>
   <desc id="desc">A night garden in Cagayan Valley with one plant for each week of GitHub activity and a small animated cat.</desc>
