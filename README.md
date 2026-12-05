@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1000&color=79C0FF&center=true&vCenter=true&width=620&lines=Turning+ideas+into+useful+software;Building+tools%2C+web+apps%2C+and+side+projects;Always+learning.+Always+shipping." alt="Typing animation: turning ideas into useful software" />
 
-[**Start a side quest**](#-start-a-side-quest) · [**Selected work**](#selected-work) · [**Contribution arcade**](#the-contribution-arcade) · [**GitHub**](https://github.com/noodlestack)
+[**Adopt your pocket pal ↗**](https://noodlestack.github.io/noodlestack/) · [**Start a side quest**](#-start-a-side-quest) · [**Selected work**](#selected-work) · [**GitHub**](https://github.com/noodlestack)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-riambon-15b6a1307/)
 
@@ -17,6 +17,16 @@
 </div>
 
 ---
+
+## 🐾 Adopt a pocket pal
+
+**Meet the Tamagotchi that lives just outside this README.** Choose a cat or dog, name it, feed it daily to build a streak, play, freshen up, and watch it earn a star collar. Your pet is saved privately in your browser—no login, tracking, or shared leaderboard.
+
+<div align="center">
+
+[**OPEN THE PET ADOPTION CENTER →**](https://noodlestack.github.io/noodlestack/)
+
+</div>
 
 ## 🎮 Start a side quest
 
