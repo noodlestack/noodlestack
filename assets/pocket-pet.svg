@@ -1,205 +1,216 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="360" viewBox="0 0 940 360" role="img" aria-labelledby="title desc">
-  <title id="title">Noodle's evening stroll through Bit-Cat City</title>
-  <desc id="desc">A colorful pixel-art city at dusk. Noodle, a little orange cat, walks along the street, greets Pip the sidewalk cat, spots Miso in a café window, and waves to a friendly baker.</desc>
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#24133f" />
-      <stop offset=".52" stop-color="#40336e" />
-      <stop offset="1" stop-color="#155c69" />
-    </linearGradient>
-    <linearGradient id="street" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#453362" />
-      <stop offset="1" stop-color="#24203e" />
-    </linearGradient>
-    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffd07b" />
-      <stop offset="1" stop-color="#f07f55" />
-    </linearGradient>
-    <pattern id="stars" width="42" height="36" patternUnits="userSpaceOnUse">
-      <circle cx="5" cy="8" r="1.2" fill="#fff1b8" opacity=".7" />
-      <circle cx="29" cy="23" r="1" fill="#a4f3cf" opacity=".65" />
-    </pattern>
-    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
-      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 320 120" role="img" aria-labelledby="title desc">
+  <title id="title">Noodle's night market</title>
+  <desc id="desc">Original 16-bit pixel art: Noodle walks a colorful market street, meets Pip the cat, sees Miso in a window, and waves to a vendor. The storefronts nod to Beehaven, Hoho.xo, and KUVENTORY.</desc>
   <style>
-    .walker { animation: stroll 18s cubic-bezier(.42, 0, .58, 1) infinite; transform-box: view-box; transform-origin: 0 0; }
-    .body-bob { animation: bob .38s steps(2, end) infinite; }
-    .legs-a, .legs-b { animation-duration: 18s; animation-timing-function: steps(1, end); animation-iteration-count: infinite; }
-    .legs-a { animation-name: gait-a; }
-    .legs-b { animation-name: gait-b; }
-    .tail { animation: tail-swish 1.5s ease-in-out infinite; transform-box: fill-box; transform-origin: 10% 85%; }
-    .friend-tail { animation: tail-swish 1.9s ease-in-out infinite; transform-box: fill-box; transform-origin: 0 100%; }
-    .friend-eyes, .window-eyes { animation: blink 4.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .wave-arm { animation: greet 18s ease-in-out infinite; transform-box: fill-box; transform-origin: 0 100%; }
-    .paw-hello { animation: meet 18s steps(1, end) infinite; }
-    .neighbor-hello { animation: neighbor 18s steps(1, end) infinite; }
-    .window-light { animation: window-glow 3.2s ease-in-out infinite alternate; }
+    .night-cat { animation: stroll 18s cubic-bezier(.42, 0, .58, 1) infinite; transform-box: view-box; transform-origin: 0 0; }
+    .step-a, .step-b { animation-duration: .34s; animation-timing-function: steps(1, end); animation-iteration-count: infinite; }
+    .step-a { animation-name: step-a; }
+    .step-b { animation-name: step-b; }
+    .cat-tail { animation: tail 1.4s steps(2, end) infinite; transform-box: fill-box; transform-origin: 0 100%; }
+    .pip-tail { animation: tail 1.8s steps(2, end) infinite; transform-box: fill-box; transform-origin: 0 100%; }
+    .eyes { animation: blink 4s steps(1, end) infinite; }
+    .market-lights { animation: lights 2.8s steps(2, end) infinite; }
+    .baker-wave { animation: wave 18s ease-in-out infinite; transform-box: fill-box; transform-origin: 0 100%; }
+    .cat-hello { animation: hello 18s steps(1, end) infinite; }
+    .baker-hello { animation: welcome 18s steps(1, end) infinite; }
     @keyframes stroll {
-      0% { transform: translate(22px, 232px); }
-      33% { transform: translate(338px, 232px); }
-      42% { transform: translate(338px, 232px); }
-      66% { transform: translate(602px, 232px); }
-      76% { transform: translate(602px, 232px); }
-      97%, 100% { transform: translate(862px, 232px); }
+      0% { transform: translate(12px, 60px); }
+      27% { transform: translate(76px, 60px); }
+      37% { transform: translate(76px, 60px); }
+      58% { transform: translate(144px, 60px); }
+      68% { transform: translate(144px, 60px); }
+      98%, 100% { transform: translate(282px, 60px); }
     }
-    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
-    @keyframes gait-a {
-      0%, 3%, 6%, 9%, 12%, 15%, 18%, 21%, 24%, 27%, 30%, 33%, 34%, 42% { opacity: 1; }
-      43%, 46%, 49%, 52%, 55%, 58%, 61%, 64%, 66%, 67%, 76% { opacity: 0; }
-      77%, 80%, 83%, 86%, 89%, 92%, 95%, 98%, 100% { opacity: 1; }
-    }
-    @keyframes gait-b {
-      0%, 3%, 6%, 9%, 12%, 15%, 18%, 21%, 24%, 27%, 30%, 33%, 34%, 42% { opacity: 0; }
-      43%, 46%, 49%, 52%, 55%, 58%, 61%, 64%, 66%, 67%, 76% { opacity: 1; }
-      77%, 80%, 83%, 86%, 89%, 92%, 95%, 98%, 100% { opacity: 0; }
-    }
-    @keyframes tail-swish { 0%, 100% { rotate: -8deg; } 50% { rotate: 12deg; } }
-    @keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.1); } }
-    @keyframes greet {
+    @keyframes step-a { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes step-b { 0%, 49% { opacity: 0; } 50%, 100% { opacity: 1; } }
+    @keyframes tail { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-18deg); } }
+    @keyframes blink { 0%, 45%, 49%, 100% { opacity: 1; } 47% { opacity: 0; } }
+    @keyframes lights { 0%, 100% { opacity: .7; } 50% { opacity: 1; } }
+    @keyframes wave {
       0%, 68% { transform: rotate(0deg); }
-      71%, 74%, 77% { transform: rotate(-24deg); }
-      72.5%, 75.5% { transform: rotate(8deg); }
+      71%, 74%, 77% { transform: rotate(-22deg); }
+      72.5%, 75.5% { transform: rotate(7deg); }
       80%, 100% { transform: rotate(0deg); }
     }
-    @keyframes meet {
-      0%, 34% { opacity: 0; }
-      37%, 41% { opacity: 1; }
-      44%, 100% { opacity: 0; }
-    }
-    @keyframes neighbor {
-      0%, 69% { opacity: 0; }
-      72%, 77% { opacity: 1; }
-      81%, 100% { opacity: 0; }
-    }
-    @keyframes window-glow { from { opacity: .7; } to { opacity: 1; } }
+    @keyframes hello { 0%, 34% { opacity: 0; } 38%, 42% { opacity: 1; } 46%, 100% { opacity: 0; } }
+    @keyframes welcome { 0%, 69% { opacity: 0; } 73%, 78% { opacity: 1; } 82%, 100% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
-      .walker, .body-bob, .legs-a, .legs-b, .tail, .friend-tail, .friend-eyes, .window-eyes, .wave-arm, .paw-hello, .neighbor-hello, .window-light { animation: none; }
-      .walker { transform: translate(338px, 232px); }
-      .legs-a { opacity: 1; }
-      .legs-b { opacity: 0; }
-      .paw-hello, .neighbor-hello { opacity: 1; }
+      .night-cat, .step-a, .step-b, .cat-tail, .pip-tail, .eyes, .market-lights, .baker-wave, .cat-hello, .baker-hello { animation: none; }
+      .night-cat { transform: translate(76px, 60px); }
+      .step-a { opacity: 1; }
+      .step-b { opacity: 0; }
+      .cat-hello, .baker-hello { opacity: 1; }
     }
   </style>
 
-  <rect x="5" y="5" width="930" height="350" rx="27" fill="url(#sky)" stroke="#ffffff" stroke-opacity=".18" stroke-width="2" />
-  <rect x="7" y="7" width="926" height="345" rx="25" fill="url(#stars)" opacity=".55" />
-  <circle cx="846" cy="58" r="23" fill="#ffda87" opacity=".92" />
-  <circle cx="854" cy="51" r="23" fill="#40336e" />
-  <text x="38" y="48" fill="#fff6df" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="25" font-weight="800" letter-spacing="-.6">Noodle's little city</text>
-  <text x="40" y="70" fill="#cfc5ef" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">pixel paws · friendly faces · one very good evening walk</text>
-
   <g shape-rendering="crispEdges">
-    <path d="M18 254V157l46-39 49 24 18-15 57 29v98z" fill="#554077" />
-    <path d="M187 254V118l43-29 54 11 47 37v117z" fill="#49366b" />
-    <path d="M563 254V130l42-31 50 15 34-27 53 24v143z" fill="#594272" />
-    <path d="M696 254V105l52-24 47 18 42-16 51 38v133z" fill="#3e4776" />
-    <path d="M831 254V145l43-30 47 29v110z" fill="#59416c" />
-    <path d="M18 254V157l46-39 49 24 18-15 57 29v98z" fill="none" stroke="#a88bd1" stroke-opacity=".4" stroke-width="2" />
-    <path d="M187 254V118l43-29 54 11 47 37v117z" fill="none" stroke="#b08bd4" stroke-opacity=".34" stroke-width="2" />
-    <path d="M563 254V130l42-31 50 15 34-27 53 24v143z" fill="none" stroke="#83d7ca" stroke-opacity=".35" stroke-width="2" />
-    <path d="M696 254V105l52-24 47 18 42-16 51 38v133z" fill="none" stroke="#90a9e8" stroke-opacity=".38" stroke-width="2" />
-    <path d="M831 254V145l43-30 47 29v110z" fill="none" stroke="#d59aca" stroke-opacity=".4" stroke-width="2" />
-  </g>
+    <rect x="1" y="1" width="318" height="118" fill="#101326" stroke="#e1a95e" stroke-width="2" />
+    <rect x="4" y="4" width="312" height="112" fill="#17182d" stroke="#69538b" stroke-width="1" />
+    <rect x="5" y="5" width="310" height="15" fill="#211a39" />
+    <path d="M5 5h72v2H5zM77 5h2v2h-2zM79 5h34v2H79z" fill="#e58d68" />
+    <text x="10" y="15" fill="#fff0c8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="7" font-weight="800" letter-spacing=".2">NOODLE'S NIGHT MARKET</text>
+    <text x="228" y="15" fill="#81e0c1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="3.5" font-weight="700">STREET QUEST 01</text>
+    <rect x="5" y="20" width="310" height="63" fill="#302447" />
+    <rect x="5" y="31" width="310" height="10" fill="#553758" />
+    <rect x="5" y="41" width="310" height="13" fill="#564363" />
+    <rect x="5" y="54" width="310" height="29" fill="#283d59" />
 
-  <g class="window-light" fill="#ffd77b">
-    <rect x="39" y="163" width="15" height="20" /><rect x="76" y="163" width="15" height="20" />
-    <rect x="139" y="172" width="14" height="19" /><rect x="164" y="172" width="14" height="19" />
-    <rect x="211" y="135" width="17" height="20" /><rect x="250" y="135" width="17" height="20" /><rect x="290" y="157" width="17" height="20" />
-    <rect x="584" y="151" width="16" height="19" /><rect x="621" y="151" width="16" height="19" /><rect x="663" y="145" width="16" height="19" />
-    <rect x="715" y="121" width="17" height="19" /><rect x="754" y="121" width="17" height="19" /><rect x="798" y="143" width="17" height="19" />
-    <rect x="850" y="160" width="16" height="19" /><rect x="890" y="160" width="16" height="19" />
-  </g>
-  <g fill="#76e0d1" opacity=".9">
-    <rect x="58" y="198" width="14" height="18" /><rect x="105" y="190" width="14" height="18" />
-    <rect x="229" y="174" width="15" height="18" /><rect x="270" y="174" width="15" height="18" />
-    <rect x="603" y="181" width="15" height="18" /><rect x="643" y="181" width="15" height="18" />
-    <rect x="733" y="155" width="15" height="18" /><rect x="776" y="155" width="15" height="18" />
-    <rect x="868" y="190" width="15" height="18" />
-  </g>
-
-  <g>
-    <rect x="335" y="151" width="226" height="105" rx="8" fill="#733f75" />
-    <rect x="325" y="142" width="246" height="20" rx="6" fill="#f07870" />
-    <path d="M339 162h218v9H339z" fill="#ffb36b" />
-    <rect x="356" y="178" width="79" height="66" rx="4" fill="#244a66" stroke="#83d7ca" stroke-width="3" />
-    <rect x="447" y="178" width="96" height="66" rx="4" fill="#233653" stroke="#ffcc78" stroke-width="3" />
-    <path d="M396 178v66M447 201h96M487 178v66" stroke="#a4f3cf" stroke-opacity=".7" stroke-width="2" />
-    <rect x="376" y="119" width="145" height="27" rx="7" fill="#f6c95d" />
-    <text x="448" y="137" text-anchor="middle" fill="#402750" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1">MOONBEAM CAFE</text>
-    <rect x="470" y="212" width="10" height="12" fill="#ffd77b" class="window-light" />
-  </g>
-
-  <rect x="7" y="253" width="926" height="48" fill="#96719a" />
-  <path d="M7 253h926M7 301h926" stroke="#ffd77b" stroke-opacity=".8" stroke-width="3" />
-  <path d="M7 281h926" stroke="#d8b8d5" stroke-opacity=".36" stroke-width="1" stroke-dasharray="5 8" />
-  <rect x="7" y="301" width="926" height="51" fill="url(#street)" />
-  <g fill="#b49ac7" opacity=".55">
-    <rect x="54" y="265" width="34" height="4" rx="2" /><rect x="166" y="284" width="24" height="4" rx="2" />
-    <rect x="538" y="265" width="28" height="4" rx="2" /><rect x="820" y="283" width="34" height="4" rx="2" />
-  </g>
-
-  <g transform="translate(742 112)" shape-rendering="crispEdges">
-    <rect x="-7" y="-5" width="48" height="64" rx="4" fill="#20294c" stroke="#85d9d4" stroke-width="3" />
-    <rect x="1" y="4" width="32" height="46" fill="#ffc96c" opacity=".7" />
-    <rect x="6" y="15" width="6" height="3" fill="#49366b" /><rect x="21" y="15" width="6" height="3" fill="#49366b" />
-    <g class="window-eyes" fill="#38284e"><rect x="7" y="15" width="5" height="6" /><rect x="21" y="15" width="5" height="6" /></g>
-    <path d="M15 25h5l-3 4z" fill="#e97473" />
-    <path d="M17 29v5m0-3-4 3m4-3 4 3" fill="none" stroke="#8c4e65" stroke-width="2" />
-    <rect x="7" y="36" width="17" height="4" fill="#f4a1a1" />
-  </g>
-
-  <g transform="translate(405 227)" shape-rendering="crispEdges">
-    <path class="friend-tail" d="M17 38q-18 6-13-10" fill="none" stroke="#b6a0db" stroke-width="6" stroke-linecap="square" />
-    <rect x="12" y="28" width="29" height="18" fill="#9d8bc8" />
-    <rect x="8" y="12" width="29" height="22" fill="#b8a2df" />
-    <rect x="8" y="4" width="9" height="12" fill="#b8a2df" /><rect x="29" y="4" width="9" height="12" fill="#b8a2df" />
-    <rect x="10" y="8" width="5" height="5" fill="#efb6c7" /><rect x="31" y="8" width="5" height="5" fill="#efb6c7" />
-    <g class="friend-eyes" fill="#342643"><rect x="15" y="20" width="4" height="4" /><rect x="28" y="20" width="4" height="4" /></g>
-    <path d="M20 27h6l-3 4z" fill="#f07f8b" />
-    <rect x="13" y="44" width="9" height="7" fill="#b8a2df" /><rect x="31" y="44" width="9" height="7" fill="#b8a2df" />
-    <rect x="2" y="52" width="45" height="5" rx="2" fill="#f0b65f" />
-    <rect x="6" y="57" width="5" height="6" fill="#684975" /><rect x="38" y="57" width="5" height="6" fill="#684975" />
-  </g>
-
-  <g transform="translate(677 207)" shape-rendering="crispEdges">
-    <circle cx="24" cy="12" r="12" fill="#efbd91" />
-    <path d="M12 12q1-14 13-13 12 1 13 13l-6-4-7 3-7-3z" fill="#342b55" />
-    <rect x="10" y="26" width="29" height="39" rx="7" fill="#41b6a7" />
-    <path d="M12 33 2 45M37 33l12-12" fill="none" stroke="#efbd91" stroke-width="8" stroke-linecap="square" />
-    <g class="wave-arm"><path d="M47 22 51 7" fill="none" stroke="#efbd91" stroke-width="8" stroke-linecap="square" /><rect x="47" y="1" width="10" height="9" rx="3" fill="#efbd91" /></g>
-    <path d="M15 63 12 82M33 63l4 19" stroke="#39436f" stroke-width="8" stroke-linecap="square" />
-    <rect x="4" y="79" width="17" height="6" rx="2" fill="#ffbd6e" /><rect x="31" y="79" width="17" height="6" rx="2" fill="#ffbd6e" />
-  </g>
-
-  <g class="walker" shape-rendering="crispEdges">
-    <g class="body-bob">
-      <path class="tail" d="M12 38q-15 8-11-9" fill="none" stroke="#f08b5e" stroke-width="7" stroke-linecap="square" />
-      <rect x="18" y="30" width="30" height="19" fill="url(#fur)" />
-      <rect x="9" y="10" width="33" height="27" fill="url(#fur)" />
-      <rect x="10" y="1" width="10" height="15" fill="#ffc274" /><rect x="32" y="1" width="10" height="15" fill="#ffc274" />
-      <rect x="12" y="5" width="5" height="7" fill="#e98079" /><rect x="35" y="5" width="5" height="7" fill="#e98079" />
-      <rect x="16" y="20" width="4" height="5" fill="#342744" /><rect x="31" y="20" width="4" height="5" fill="#342744" />
-      <rect x="23" y="27" width="7" height="4" fill="#a74b68" />
-      <rect x="15" y="34" width="34" height="5" fill="#69e0c3" />
-      <rect x="27" y="33" width="7" height="7" fill="#ffe47e" />
-      <g class="legs-a"><rect x="20" y="47" width="9" height="13" fill="#f08b5e" /><rect x="38" y="47" width="9" height="9" fill="#f08b5e" /><rect x="35" y="54" width="13" height="5" fill="#ffd07b" /></g>
-      <g class="legs-b"><rect x="20" y="47" width="9" height="9" fill="#f08b5e" /><rect x="26" y="54" width="13" height="5" fill="#ffd07b" /><rect x="38" y="47" width="9" height="13" fill="#f08b5e" /></g>
+    <g fill="#f2d78c">
+      <rect x="20" y="27" width="2" height="2" /><rect x="45" y="24" width="2" height="2" />
+      <rect x="99" y="29" width="2" height="2" /><rect x="166" y="25" width="2" height="2" />
+      <rect x="216" y="31" width="2" height="2" /><rect x="257" y="24" width="2" height="2" />
+      <rect x="299" y="35" width="2" height="2" />
     </g>
-  </g>
+    <g fill="#a6e3d1">
+      <rect x="31" y="35" width="2" height="2" /><rect x="126" y="26" width="2" height="2" />
+      <rect x="187" y="33" width="2" height="2" /><rect x="239" y="27" width="2" height="2" />
+    </g>
+    <path d="M281 28h8v2h4v2h-4v2h-8v-2h-4v-2h4z" fill="#f8d17a" />
+    <path d="M283 30h6v2h-6z" fill="#302447" />
 
-  <g class="paw-hello" transform="translate(391 199)" filter="url(#softGlow)">
-    <path d="M12 0c-3 0-4 4-4 7-2-3-6-2-6 1 0 5 8 11 10 12 3-2 11-7 11-12 0-3-4-5-7-1 0-4-1-7-4-7z" fill="#ff9b9d" />
-  </g>
-  <g class="neighbor-hello" transform="translate(725 183)">
-    <rect x="0" y="0" width="39" height="21" rx="8" fill="#f7d56d" />
-    <path d="M10 21 7 27 17 21" fill="#f7d56d" />
-    <text x="19" y="15" text-anchor="middle" fill="#42315f" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="800">HI!</text>
-  </g>
+    <g fill="#202b49" shape-rendering="crispEdges">
+      <path d="M5 62V46h8v-8h8v-6h17v6h6v24z" />
+      <path d="M42 62V42h6v-8h10v-6h14v6h6v28z" />
+      <path d="M195 62V40h8v-8h12v-8h19v8h8v30z" />
+      <path d="M241 62V43h8v-7h9v-9h16v7h8v28z" />
+      <path d="M280 62V44h8v-7h9v-7h14v32z" />
+    </g>
+    <g fill="#6975a0" opacity=".8">
+      <rect x="11" y="44" width="3" height="4" /><rect x="26" y="41" width="3" height="4" />
+      <rect x="52" y="39" width="3" height="4" /><rect x="64" y="47" width="3" height="4" />
+      <rect x="203" y="43" width="3" height="4" /><rect x="222" y="37" width="3" height="4" />
+      <rect x="252" y="42" width="3" height="4" /><rect x="293" y="42" width="3" height="4" />
+    </g>
 
-  <path d="M38 316h864" stroke="#ffffff" stroke-opacity=".18" />
-  <text x="40" y="339" fill="#d5c9f1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">BIT-CAT CITY · FOLLOW NOODLE'S EVENING STROLL</text>
-  <g transform="translate(862 327)" fill="#ffcf75"><rect x="0" y="0" width="6" height="6" /><rect x="9" y="0" width="6" height="6" /><rect x="18" y="0" width="6" height="6" /></g>
+    <rect x="9" y="49" width="62" height="34" fill="#263553" />
+    <rect x="9" y="46" width="62" height="4" fill="#e49a58" />
+    <rect x="13" y="38" width="54" height="9" fill="#9d594d" />
+    <rect x="15" y="40" width="50" height="5" fill="#f1c15f" />
+    <text x="40" y="44" text-anchor="middle" fill="#432843" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="3.4" font-weight="800">BEEHAVEN</text>
+    <rect x="14" y="54" width="23" height="20" fill="#13283f" stroke="#80cfc0" stroke-width="1" />
+    <rect x="43" y="54" width="22" height="20" fill="#192b48" stroke="#80cfc0" stroke-width="1" />
+    <path d="M26 54v20M43 63h22M54 54v20" stroke="#d49a6c" stroke-width="1" />
+    <g class="market-lights" fill="#f6ca68"><rect x="18" y="57" width="3" height="4" /><rect x="49" y="57" width="3" height="4" /></g>
+
+    <rect x="79" y="47" width="88" height="36" fill="#3d2c54" />
+    <rect x="75" y="43" width="96" height="6" fill="#cc6e76" />
+    <rect x="81" y="36" width="84" height="8" fill="#e49c5d" />
+    <rect x="89" y="38" width="68" height="4" fill="#ffe08b" />
+    <text x="123" y="41" text-anchor="middle" fill="#432843" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="3.6" font-weight="800">HOHO.XO</text>
+    <rect x="85" y="54" width="31" height="25" fill="#14354b" stroke="#76d7c6" stroke-width="1" />
+    <rect x="123" y="54" width="37" height="25" fill="#1c3049" stroke="#f2c56a" stroke-width="1" />
+    <path d="M100 54v25M123 66h37M142 54v25" stroke="#d68b75" stroke-width="1" />
+    <rect x="91" y="59" width="3" height="4" fill="#ffe08b" /><rect x="133" y="59" width="3" height="4" fill="#ffe08b" />
+    <path d="M112 35h3v-4h3v4h3v4h-9z" fill="#81e0c1" />
+
+    <rect x="204" y="48" width="70" height="35" fill="#214454" />
+    <rect x="201" y="44" width="76" height="6" fill="#58b8a2" />
+    <rect x="207" y="37" width="64" height="8" fill="#f07870" />
+    <rect x="210" y="39" width="58" height="4" fill="#ffcf78" />
+    <text x="239" y="42" text-anchor="middle" fill="#362548" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="3" font-weight="800">KUVENTORY</text>
+    <rect x="210" y="55" width="24" height="23" fill="#173047" stroke="#ffe08b" stroke-width="1" />
+    <rect x="240" y="55" width="28" height="23" fill="#19364b" stroke="#81e0c1" stroke-width="1" />
+    <path d="M222 55v23M240 66h28M254 55v23" stroke="#d9857a" stroke-width="1" />
+    <g class="market-lights" fill="#f7cb68"><rect x="214" y="59" width="3" height="4" /><rect x="245" y="59" width="3" height="4" /></g>
+
+    <rect x="4" y="82" width="312" height="15" fill="#9b6685" />
+    <rect x="4" y="82" width="312" height="2" fill="#f0c06d" />
+    <path d="M4 91h312" stroke="#c890a0" stroke-width="1" stroke-dasharray="3 3" />
+    <rect x="4" y="97" width="312" height="17" fill="#20263d" />
+    <path d="M4 97h312" stroke="#f3bb6a" stroke-width="2" />
+    <g fill="#cc9cc4" opacity=".8">
+      <rect x="28" y="88" width="12" height="1" /><rect x="74" y="94" width="9" height="1" />
+      <rect x="154" y="88" width="13" height="1" /><rect x="296" y="94" width="12" height="1" />
+    </g>
+    <g fill="#f0bf68"><rect x="32" y="104" width="12" height="2" /><rect x="276" y="104" width="12" height="2" /></g>
+
+    <g transform="translate(260 87)" shape-rendering="crispEdges">
+      <rect x="0" y="3" width="30" height="8" fill="#25203b" />
+      <rect x="2" y="1" width="24" height="4" fill="#52b8a7" />
+      <rect x="5" y="3" width="6" height="3" fill="#f4d276" /><rect x="14" y="3" width="6" height="3" fill="#f4d276" />
+      <rect x="1" y="7" width="27" height="3" fill="#e67865" />
+      <rect x="4" y="10" width="6" height="4" fill="#171a2f" /><rect x="21" y="10" width="6" height="4" fill="#171a2f" />
+      <rect x="6" y="11" width="2" height="2" fill="#f2c56a" /><rect x="23" y="11" width="2" height="2" fill="#f2c56a" />
+    </g>
+
+    <g transform="translate(112 61)" shape-rendering="crispEdges">
+      <path class="pip-tail" d="M2 23h4v-4h4v4H8v4H4v-2H2z" fill="#29213d" />
+      <path d="M4 22h4v-4h4v2h4v-2h4v4h4v10H4z" fill="#342640" />
+      <path d="M6 22h4v-4h2v5h5v-5h2v4h3v9H6z" fill="#9e8bc9" />
+      <rect x="10" y="25" width="2" height="3" fill="#29213d" /><rect x="18" y="25" width="2" height="3" fill="#29213d" />
+      <rect x="13" y="29" width="4" height="2" fill="#f08b94" />
+      <rect x="7" y="31" width="5" height="3" fill="#9e8bc9" /><rect x="17" y="31" width="5" height="3" fill="#9e8bc9" />
+      <rect x="8" y="34" width="5" height="2" fill="#342640" /><rect x="17" y="34" width="5" height="2" fill="#342640" />
+    </g>
+
+    <g transform="translate(281 35)" shape-rendering="crispEdges">
+      <rect x="0" y="0" width="18" height="22" fill="#151c35" stroke="#83d7ca" stroke-width="1" />
+      <rect x="2" y="2" width="14" height="18" fill="#f1c46d" />
+      <path d="M4 6h3v2H4zM11 6h3v2h-3z" fill="#433257" />
+      <path d="M5 12h2v2H5zM11 12h2v2h-2zM7 15h4v2H7z" fill="#a94f66" />
+    </g>
+
+    <g transform="translate(184 49)" shape-rendering="crispEdges">
+      <rect x="8" y="0" width="12" height="2" fill="#33233d" />
+      <rect x="6" y="2" width="16" height="10" fill="#33233d" />
+      <rect x="8" y="3" width="12" height="8" fill="#c5846d" />
+      <rect x="8" y="3" width="12" height="3" fill="#30233e" />
+      <rect x="11" y="7" width="2" height="2" fill="#25213a" /><rect x="16" y="7" width="2" height="2" fill="#25213a" />
+      <rect x="13" y="9" width="3" height="1" fill="#83475b" />
+      <rect x="4" y="12" width="20" height="15" fill="#392849" />
+      <rect x="6" y="12" width="16" height="12" fill="#48b6a3" />
+      <rect x="8" y="16" width="12" height="2" fill="#b4e8ca" />
+      <rect x="8" y="25" width="5" height="9" fill="#263450" /><rect x="16" y="25" width="5" height="9" fill="#263450" />
+      <rect x="6" y="32" width="8" height="2" fill="#f1bf6d" /><rect x="15" y="32" width="8" height="2" fill="#f1bf6d" />
+      <g class="baker-wave">
+        <rect x="22" y="13" width="4" height="10" fill="#c5846d" />
+        <rect x="24" y="9" width="4" height="5" fill="#c5846d" />
+      </g>
+    </g>
+
+    <g class="night-cat" shape-rendering="crispEdges">
+      <g class="cat-tail">
+        <path d="M2 23h4v-5h4v3h-3v5H3v-2H1v-3h1z" fill="#33233e" />
+        <path d="M3 22h4v-4h2v4H7v4H3z" fill="#f39c52" />
+      </g>
+      <path d="M7 19h23v12h-3v4H10v-3H7z" fill="#33233e" />
+      <path d="M9 20h19v11h-3v2H12v-2H9z" fill="#ed934a" />
+      <path d="M12 25h10v6h-8v-2h-2z" fill="#f6c875" />
+      <path d="M8 9h4V5h6V3h8v3h5v4h3v12H7V12h1z" fill="#33233e" />
+      <path d="M10 10h3V7h5V5h6v3h5v4h2v7H9v-7h1z" fill="#f39c52" />
+      <path d="M14 7h3v3h-3zM25 8h4v3h-4z" fill="#f3b2a1" />
+      <path d="M17 13h2v3h-2zM27 13h2v3h-2z" fill="#29213b" />
+      <path d="M20 17h3v2h-3z" fill="#f08a91" />
+      <path d="M17 18h4v3h-4z" fill="#fff0d4" />
+      <path d="M10 22h21v3H10z" fill="#63d5b6" />
+      <path d="M18 22h5v5h-5z" fill="#ffe17b" />
+      <path d="M27 21h5v8h-5z" fill="#6c7bd1" />
+      <g class="step-a">
+        <path d="M10 31h6v5h-4v3H8v-3h2z" fill="#33233e" />
+        <path d="M23 31h6v5h-2v3h-5v-3h1z" fill="#33233e" />
+        <path d="M10 32h5v4h-3v3H9v-3h1z" fill="#ed934a" />
+        <path d="M24 32h4v4h-2v3h-4v-3h2z" fill="#ed934a" />
+      </g>
+      <g class="step-b">
+        <path d="M10 31h6v5h-2v3H9v-3h1z" fill="#33233e" />
+        <path d="M23 31h6v5h-4v3h-4v-3h2z" fill="#33233e" />
+        <path d="M10 32h5v4h-2v3h-3v-3h1z" fill="#ed934a" />
+        <path d="M24 32h4v4h-3v3h-3v-3h2z" fill="#ed934a" />
+      </g>
+    </g>
+
+    <g class="cat-hello" transform="translate(103 58)">
+      <path d="M6 0h4v2h4v4h-2v3H8V7H5V3h2z" fill="#ff8fa0" />
+      <rect x="7" y="2" width="2" height="2" fill="#ffe68a" />
+    </g>
+    <g class="baker-hello" transform="translate(207 42)">
+      <rect x="0" y="0" width="17" height="9" fill="#ffe17b" />
+      <path d="M4 9 2 12 8 9" fill="#ffe17b" />
+      <text x="8.5" y="6.5" text-anchor="middle" fill="#33233e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="4" font-weight="800">HI!</text>
+    </g>
+
+    <rect x="5" y="114" width="310" height="2" fill="#28213e" />
+    <text x="9" y="113" fill="#dbc5ec" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="3.2" font-weight="700">A TINY ORIGINAL SPRITE SCENE · SAY HI BELOW</text>
+    <g fill="#f5cb6b"><rect x="294" y="109" width="3" height="3" /><rect x="300" y="109" width="3" height="3" /><rect x="306" y="109" width="3" height="3" /></g>
+  </g>
 </svg>
