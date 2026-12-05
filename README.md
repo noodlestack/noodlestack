@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1000&color=79C0FF&center=true&vCenter=true&width=620&lines=Turning+ideas+into+useful+software;Building+tools%2C+web+apps%2C+and+side+projects;Always+learning.+Always+shipping." alt="Typing animation: turning ideas into useful software" />
 
-[**Noodle's night market**](#-noodles-night-market) · [**Choose a side quest**](#-start-a-side-quest) · [**Selected work**](#selected-work) · [**GitHub**](https://github.com/noodlestack)
+[**Noodle's night market**](#-noodles-night-market) · [**Pet activities**](#noodles-activity-deck) · [**Choose a side quest**](#-start-a-side-quest) · [**Selected work**](#selected-work) · [**GitHub**](https://github.com/noodlestack)
 
 [![Beehaven](https://img.shields.io/badge/Beehaven-B64D2E?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/noodlestack/beehaven)
 [![Hoho.xo](https://img.shields.io/badge/Hoho.xo-6543B4?style=for-the-badge&logo=webgl&logoColor=white)](https://hoho-xo.vercel.app)
@@ -45,20 +45,52 @@ The vendor recognizes the orange cat on its nightly walk. One wave in each direc
 
 </details>
 
+## Noodle's activity deck
+
+**Pick a scene:** open a control to watch Noodle do a little more than stroll by.
+
+<details>
+<summary><strong>🎾 Toss a pixel ball — fetch mode</strong></summary>
+
+Noodle spots the ball, springs after it, and brings the night-market game around again.
+
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/pocket-pet-fetch.svg" width="100%" alt="Looping original pixel animation of Noodle chasing a bouncing pixel ball" />
+
+</details>
+
+<details>
+<summary><strong>🐈‍⬛ Invite Pip over — friend mode</strong></summary>
+
+A quick hello turns into a little neighborhood-cat chase. Pip and Noodle are original characters in the same pixel-art style.
+
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/pocket-pet-friends.svg" width="100%" alt="Looping original pixel animation of Noodle and Pip meeting, showing a heart, then chasing each other" />
+
+</details>
+
+<details>
+<summary><strong>🌙 Call it a night — nap mode</strong></summary>
+
+After the patrol and play session, Noodle curls up by the window for a tiny pixel nap.
+
+<img src="https://raw.githubusercontent.com/noodlestack/noodlestack/main/assets/pocket-pet-nap.svg" width="100%" alt="Looping original pixel animation of Noodle sleeping on a moonlit windowsill" />
+
+</details>
+
+> **What the controls do:** each click opens a different looping scene using GitHub's built-in `<details>` interaction. GitHub profile READMEs can't run custom JavaScript, react to a visitor's cursor, or remember a pet's state, so these are animated vignettes—not a persistent Tamagotchi or a full VS Code Pets panel.
+
 <details>
 <summary><strong>🎨 How I researched the pixel-art approach</strong></summary>
 
-I looked at creators who build profile art around custom characters and animation:
+I looked at creators and tools that make profile art feel like a small world of its own:
 
+- [**VS Code Pets**](https://github.com/tonybaloney/vscode-pets) — the inspiration for the fetch and friend scenes; its extension supports pointer play, ball throwing, and multiple pets that become friends. Those controls run inside VS Code, not a GitHub README.
 - [**prsdx/github-pet**](https://github.com/prsdx/github-pet) — hand-drawn pixel-cell characters animated inside SVG; useful precedent for keeping the art self-contained in a README.
 - [**codewithwan/awan**](https://github.com/codewithwan/awan) — a pixel character with distinct walk frames and timed story beats; that inspired Noodle's sprite-first walk cycle.
 - [**enjidev/enjidev**](https://github.com/enjidev/enjidev) — coordinated profile colors and badges; that informed the brighter project palette here.
 
-The sprite, street, and scene are original artwork. The animation uses the SVG itself—no JavaScript, separate site, or external pet service.
+The sprite, street, and activity scenes are original artwork. The animations live in SVG—no JavaScript, separate site, or external pet service.
 
 </details>
-
-> **README reality check:** the scene loops as an image, and the story panels open with GitHub's built-in disclosures. GitHub doesn't remember visitor clicks or run a per-reader game, so the greetings are part of the animation—not saved game state.
 
 ## 🎮 Start a side quest
 
