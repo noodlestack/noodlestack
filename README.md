@@ -61,7 +61,7 @@ I build verified multi-agent developer tools, ledger-backed financial apps, and 
 - **Key decision:** Separates raw detection from verified status via typed VerificationFinding stages and pairs tamper rules with a benign-refactor heuristic.
 - **Lessons learned:** Cross-file test splits require patch-wide assertion accounting to avoid false positives.
 - **Next milestone:** Bounded pairwise combination minimization and PR check-run annotations.
-- **Evidence:** 82 passing Rust tests (79 core + 1 semantic conflict benchmark + 2 tamper precision/recall/F1 >= 0.95 benchmarks) and zero-warning clippy.
+- **Evidence:** 82 passing Rust tests (79 core + 1 semantic conflict benchmark + 2 tamper precision/recall/F1 >= 0.95 benchmarks), WCAG AA contrast checks, zero-warning clippy, and static cockpit Vercel/Netlify manifests.
 - **Demo / Reference:** https://github.com/noodlestack/beehaven/releases
 
 ### [Clearithm](https://github.com/noodlestack/clearithm) · `active`
@@ -74,7 +74,7 @@ I build verified multi-agent developer tools, ledger-backed financial apps, and 
 - **Key decision:** Replaced floating-point totals with currency-aware integer minor units and blocked auto-approval whenever any critical field confidence falls below 0.85.
 - **Lessons learned:** Tracking SHA-256 bank fingerprints per vendor catches silent remittance overrides without exposing raw account numbers.
 - **Next milestone:** Multi-page table bounding-box overlays and ERP webhook export retries.
-- **Evidence:** 12 passing Vitest/Supertest suites (including minor-unit, tenant isolation, idempotency, and held-out benchmark assertions) plus clean server/client builds.
+- **Evidence:** 12 passing Vitest/Supertest suites (minor-unit, tenant isolation, idempotency, benchmark assertions), Warm Archival Ledger UI pass, static preview fallback, and Vercel/Netlify deploy configs.
 - **Demo / Reference:** https://github.com/noodlestack/clearithm#quickstart
 
 ### [KUVENTORY](https://github.com/noodlestack/KUVENTORY) · `active`
@@ -87,8 +87,8 @@ I build verified multi-agent developer tools, ledger-backed financial apps, and 
 - **Key decision:** Enforced ledger immutability via database triggers, moved currency math to BIGINT minor units, and quarantined negative-balance attempts.
 - **Lessons learned:** Untracking local env files early and separating POS webhook normalization from core ledger tables prevents coupling and secret leaks.
 - **Next milestone:** Live Postgres container test runner for SQL migration and RLS assertions in CI.
-- **Evidence:** 8 Vitest suites validating 14 restaurant scenarios plus property-based ledger invariants, oxlint, tsc, and Vite production build.
-- **Demo / Reference:** https://github.com/noodlestack/KUVENTORY#operating-model
+- **Evidence:** 8 Vitest suites validating 14 restaurant scenarios plus property-based ledger invariants, Warm Kitchen Ledger UI pass, oxlint, tsc, GitHub Pages build, and Vercel/Netlify configs.
+- **Demo / Reference:** https://noodlestack.github.io/KUVENTORY/
 
 ### [Google AI Stack Hub](https://github.com/noodlestack/google-ai-hub) · `active`
 
