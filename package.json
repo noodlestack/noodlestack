@@ -1,0 +1,12 @@
+{
+  "name": "noodlestack-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render-readme.mjs",
+    "check:sync": "node scripts/render-readme.mjs --check",
+    "validate": "node scripts/validate-readme.mjs",
+    "test": "node --test tests/portfolio.test.mjs"
+  }
+}
